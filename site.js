@@ -63,7 +63,7 @@ var EMAIL     = 'SouthDakotaSafetyDays@gmail.com';
                 '<div class="footer-grid">' +
                     '<div>' +
                         '<div class="footer-brand"><img src="images/LOGO.png" alt=""><strong>South Dakota Safety Days</strong></div>' +
-                        '<p>A yearly event honoring the firefighters, law enforcement officers, EMTs, paramedics and 911 dispatchers of Aurora County, South Dakota.</p>' +
+                        '<p>A yearly event honoring South Dakota\'s firefighters, law enforcement officers, EMTs, paramedics and 911 dispatchers. Founded in Aurora County.</p>' +
                     '</div>' +
                     '<div><h4>Pages</h4><ul class="footer-links">' + pageLinks + '</ul></div>' +
                     '<div><h4>Connect</h4><ul class="footer-links">' +
