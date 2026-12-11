@@ -367,7 +367,7 @@ p:last-child { margin-bottom: 0; }
 .footer-bottom { padding-top: 22px; font-size: 13px; line-height: 1.7; text-align: center; }
 
 /* ---------- Phone & tablet ---------- */
-@media (max-width: 1180px) {
+@media (max-width: 1320px) {
     .brand-name { font-size: 1.1rem; }
     .brand-name span { display: none; }
     .brand img { height: 44px; }
