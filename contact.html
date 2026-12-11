@@ -10,6 +10,14 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css?v=1">
+    <style>
+        /* Contact page only: merch preview */
+        .merch-card { grid-column: 1 / -1; }
+        .merch-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 8px; }
+        .merch-row img { width: 100%; aspect-ratio: 1; object-fit: cover; border: 1px solid var(--line); border-radius: var(--radius); transition: transform 0.2s; }
+        .merch-row a:hover img { transform: translateY(-3px); }
+        @media (max-width: 640px) { .merch-row { grid-template-columns: 1fr 1fr; } }
+    </style>
 </head>
 <body data-page="contact">
 
@@ -24,7 +32,7 @@
     </section>
 
     <section class="section">
-        <div class="container grid-2">
+        <div class="container grid-3">
             <div class="card gold-top">
                 <h3>Email</h3>
                 <p>The fastest way to reach us.</p>
@@ -45,9 +53,15 @@
                 <h3>Mail</h3>
                 <p>South Dakota Safety Days<br>TilTechDoUsPart LLC<br>P.O. Box 391<br>Plankinton, SD 57368</p>
             </div>
-            <div class="card gold-top">
+            <div class="card gold-top merch-card">
                 <h3>Merch Shop</h3>
-                <p>T-shirts, mugs and more with the South Dakota Safety Days logo.</p>
+                <p>Shirts made for the people who answer the call, and the families who love them.</p>
+                <div class="merch-row">
+                    <a href="https://southdakotasafetydays.printify.me/" target="_blank" rel="noopener"><img src="images/merch-5.jpg" alt="White t-shirt with EMT gingerbread design: We pick up the pieces. Happy holidays." loading="lazy"></a>
+                    <a href="https://southdakotasafetydays.printify.me/" target="_blank" rel="noopener"><img src="images/merch-6.jpg" alt="Purple t-shirt with 911 dispatcher raccoon design: Currently unavailable." loading="lazy"></a>
+                    <a href="https://southdakotasafetydays.printify.me/" target="_blank" rel="noopener"><img src="images/merch-7.jpg" alt="Red t-shirt with firefighter design: Every. Single. Year." loading="lazy"></a>
+                    <a href="https://southdakotasafetydays.printify.me/" target="_blank" rel="noopener"><img src="images/merch-8.jpg" alt="White t-shirt with police snowman design: Freeze!" loading="lazy"></a>
+                </div>
                 <div class="btn-row">
                     <a href="https://southdakotasafetydays.printify.me/" class="btn btn-gold" target="_blank" rel="noopener">Shop Merch</a>
                 </div>
