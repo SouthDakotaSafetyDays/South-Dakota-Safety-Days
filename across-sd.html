@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Across South Dakota | South Dakota Safety Days</title>
+    <meta name="description" content="South Dakota counties proclaiming October as First Responders Appreciation Month. See the map, join the movement, and share your county's first responder events.">
+    <link rel="canonical" href="https://southdakotasafetydays.com/across-sd.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=2">
+    <style>
+        /* Across SD page only */
+        .map-box { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }
+        .sd-map { width: 100%; height: auto; display: block; }
+        .sd-map path { fill: #e8e4da; stroke: #ffffff; stroke-width: 1.2; transition: fill 0.2s; }
+        .sd-map path:hover { fill: #cfd8e6; }
+        .sd-map path.signed { fill: var(--gold); }
+        .sd-map path.signed:hover { fill: var(--gold-light); }
+        .legend { display: flex; gap: 22px; flex-wrap: wrap; margin-top: 14px; font-size: 15px; color: var(--muted); }
+        .legend span::before { content: ''; display: inline-block; width: 14px; height: 14px; border-radius: 3px; margin-right: 8px; vertical-align: -2px; background: #e8e4da; }
+        .legend .on::before { background: var(--gold); }
+        .count { font-family: var(--head); font-size: 4rem; font-weight: 700; color: var(--navy); line-height: 1; }
+        .count small { font-size: 1.6rem; color: var(--muted); }
+        .county-list { list-style: none; margin-top: 14px; }
+        .county-list li { padding: 10px 0; border-bottom: 1px solid var(--line); font-weight: 600; color: var(--navy); }
+        .county-list li::before { content: ''; display: inline-block; width: 10px; height: 10px; border-radius: 2px; background: var(--gold); margin-right: 10px; }
+    </style>
+</head>
+<body data-page="across">
+
+    <header id="site-header"></header>
+
+    <section class="page-hero">
+        <div class="container">
+            <span class="eyebrow">Across South Dakota</span>
+            <h1>County by County</h1>
+            <p>Counties across South Dakota are proclaiming October as First Responders Appreciation Month.</p>
+        </div>
+    </section>
+
+    <!-- MAP -->
+    <section class="section">
+        <div class="container split" style="grid-template-columns: 1fr 1.6fr;">
+            <div>
+                <span class="eyebrow">The Proclamation Map</span>
+                <h2>Who has signed</h2>
+                <div class="rule"></div>
+                <p>Aurora County was the first county in South Dakota to proclaim October as First Responders Appreciation Month. Sully County followed. Every gold county on the map has made the same commitment to its first responders.</p>
+                <div class="count" style="margin-top:22px;"><span id="signedCount">0</span> <small>of 66 counties</small></div>
+                <ul class="county-list" id="countyList"></ul>
+            </div>
+            <div class="map-box">
+<svg class="sd-map" viewBox="0 0 900 520" role="img" aria-label="Map of South Dakota counties. Counties that have proclaimed October as First Responders Appreciation Month are shown in gold.">
+<path data-county="Aurora" d="M600.7,308.8L651.2,307.4L652.3,320L653.3,360L653.9,371.9L613,372.6L603.4,372.8L602.1,321.4L601,321.4Z"><title>Aurora County</title></path>
+<path data-county="Beadle" d="M609.8,205.8L685.6,204.4L698.4,204L699.1,216.8L700.6,268.2L650.3,269.2L611.4,270.1Z"><title>Beadle County</title></path>
+<path data-county="Bennett" d="M249.4,388.2L343.8,389.9L343.1,447.4L300.3,447.1L251.3,445.7L251.7,426.6L248.6,426.6Z"><title>Bennett County</title></path>
+<path data-county="Bon Homme" d="M681.2,419.7L728.2,418.3L730,464.8L724.7,466.4L715,465.6L707.2,463.2L704.1,464.6L700.9,474.1L696.4,477.9L689,479.2L674.4,468.4L678.2,463.7L677.2,457.8L680.1,448.4L678,444.4L678.1,431.6Z"><title>Bon Homme County</title></path>
+<path data-county="Brookings" d="M775.1,214.5L800.6,213.3L845.7,211.4L848.1,262.3L802.3,264.4L777,265.4Z"><title>Brookings County</title></path>
+<path data-county="Brown" d="M603.9,14L635.8,13.7L677.3,12.7L680.3,12.7L681.7,63.7L682.7,114.9L606.6,116.2L606.2,116.2L605.2,66L604.8,65.2Z"><title>Brown County</title></path>
+<path data-county="Brule" d="M542.6,309.8L588.2,309L600.7,308.8L601,321.4L602.1,321.4L603.4,372.8L549.8,373.5L551.3,368.9L545.1,361.7L544.7,356.5L541.2,350.6L532.4,350.8L532.3,346.3L537.6,343.4L537.2,333.2L542.1,330.6L548,320.6L543,315.8Z"><title>Brule County</title></path>
+<path data-county="Buffalo" d="M519.1,272L548.2,271.3L587.6,270.5L588.2,309L542.6,309.8L542.9,300.8L533.7,293.3L526.1,292.1L521.1,286.8L522.9,278.2Z"><title>Buffalo County</title></path>
+<path data-county="Butte" d="M52.1,145.2L54,144.7L55.4,113.6L104.8,115.6L167.6,117.9L166.8,143.4L164,207.4L100.9,205.1L74.2,203.9L71.9,206.3L67.4,204.6L62.4,207.2L49.6,207.8L51.6,163.2Z"><title>Butte County</title></path>
+<path data-county="Campbell" d="M422.5,14.9L485.6,15L502.2,15.1L502.9,66.1L429.4,66.2L432,58L439,56.1L441.9,49.5L434.9,33.6L433.9,25.8Z"><title>Campbell County</title></path>
+<path data-county="Charles Mix" d="M549.8,373.6L549.8,373.5L603.4,372.8L613,372.6L613,391.6L616,391.1L677.7,415.6L681.2,419.7L678.1,431.6L678,444.4L680.1,448.4L677.2,457.8L678.2,463.7L674.4,468.4L672.1,468.7L662.7,463.3L657.2,462.3L653.3,459.4L640,453.1L636.4,445.8L633.5,439.8L623.4,434.9L615.7,434.7L606.7,424.6L597.8,423.5L595.4,419.9L595.3,413L592.9,410.1L584.1,408.5L574.3,399.5L563.7,382.9L554.2,382.6L548.4,378.2Z"><title>Charles Mix County</title></path>
+<path data-county="Clark" d="M683.1,127.8L733.7,126.5L735.8,177.5L737.1,215.7L699.1,216.8L698.4,204L685.6,204.4L684.9,166L684.2,166Z"><title>Clark County</title></path>
+<path data-county="Clay" d="M779.8,429L805.2,428L817.9,427.5L820.2,483.2L809.2,479.3L804.7,481.6L801.3,475.7L797.1,475.7L784.6,474.7L781.4,470.6Z"><title>Clay County</title></path>
+<path data-county="Codington" d="M733.7,126.5L761.6,125.4L796.9,124.2L798.4,149.7L799,175.1L735.8,177.5Z"><title>Codington County</title></path>
+<path data-county="Corson" d="M269,13L343.5,14.2L421,14.9L422.5,14.9L433.9,25.8L434.9,33.6L441.9,49.5L439,56.1L432,58L429.4,66.2L423.4,74.8L427.9,78.7L433.4,78.3L438.6,84.1L410.8,84.1L322,83.3L267.6,82.3Z"><title>Corson County</title></path>
+<path data-county="Custer" d="M44.8,313.2L189.7,318.2L188.7,326.6L184,330.7L176,342.6L173.6,346.9L166.1,344.1L162.7,352.3L155.4,353.9L154.8,372.8L42.3,368.3L42.5,364.6Z"><title>Custer County</title></path>
+<path data-county="Davison" d="M652.3,320L690,319.1L691.8,370.7L675.7,371.3L653.9,371.9L653.3,360Z"><title>Davison County</title></path>
+<path data-county="Day" d="M682.7,114.9L681.7,63.7L744.1,61.9L745,66.2L759,65.7L760.8,104L761.6,125.4L733.7,126.5L683.1,127.8Z"><title>Day County</title></path>
+<path data-county="Deuel" d="M799,175.1L798.4,149.7L842.7,147.6L844.3,172.9L845.5,198.5L845.7,211.4L800.6,213.3Z"><title>Deuel County</title></path>
+<path data-county="Dewey" d="M322,83.3L410.8,84.1L438.6,84.1L439.7,88.3L445.6,97.5L441.2,106.9L446.8,117.4L444.9,130.2L440.1,139L441.2,144.9L444.9,150.7L433.4,149.6L430,155.1L431.8,168.6L432.2,174.7L424.7,180.6L417.6,188.7L410.5,187.4L403.7,179.5L399.6,179.8L399.2,187.2L390.6,188.2L387.6,185.3L378.2,187.2L367.3,193.8L364,191.5L355.4,190.3L355.7,154.1L318,153.6L319.6,147.1L320.3,96L321.8,96Z"><title>Dewey County</title></path>
+<path data-county="Douglas" d="M613,372.6L653.9,371.9L675.7,371.3L676.2,373.3L677.7,415.6L616,391.1L613,391.6Z"><title>Douglas County</title></path>
+<path data-county="Edmunds" d="M503.6,66.1L604.8,65.2L605.2,66L606.2,116.2L518.1,117.2L504,117.3Z"><title>Edmunds County</title></path>
+<path data-county="Fall River" d="M42.3,368.3L154.8,372.8L152.5,442.9L98.2,440.8L39.6,438.4L41.5,394.9Z"><title>Fall River County</title></path>
+<path data-county="Faulk" d="M518.1,117.2L606.2,116.2L606.6,116.2L607.9,167.2L545.9,168.2L518.6,168.4Z"><title>Faulk County</title></path>
+<path data-county="Grant" d="M760.8,104L783.4,103.2L784.7,98.8L838.5,96.5L840.8,104.9L842.7,147.6L798.4,149.7L796.9,124.2L761.6,125.4Z"><title>Grant County</title></path>
+<path data-county="Gregory" d="M524.6,373.7L549.8,373.6L548.4,378.2L554.2,382.6L563.7,382.9L574.3,399.5L584.1,408.5L592.9,410.1L595.3,413L595.4,419.9L597.8,423.5L606.7,424.6L615.7,434.7L623.4,434.9L633.5,439.8L636.4,445.8L555.4,447.2L525.3,447.5Z"><title>Gregory County</title></path>
+<path data-county="Haakon" d="M264.3,223.7L264.7,223.7L270.8,220.5L285.1,221.5L291.6,215.8L300.2,213.3L304,215.3L317.1,214.2L322.9,206L331.2,202.2L332.8,198.8L346.3,198L355.4,190.3L355.3,198.8L353.4,198.8L352.9,249.8L351.7,249.8L351.5,275.4L364,275.5L363.7,301L361.8,301L266.6,299.7L262.4,299.5L263.4,248.3Z"><title>Haakon County</title></path>
+<path data-county="Hamlin" d="M735.8,177.5L799,175.1L800.6,213.3L775.1,214.5L737.1,215.7Z"><title>Hamlin County</title></path>
+<path data-county="Hand" d="M545.9,168.2L607.9,167.2L609,167.2L609.8,205.8L611.4,270.1L587.6,270.5L548.2,271.3L547.6,219.5L546.1,219.6Z"><title>Hand County</title></path>
+<path data-county="Hanson" d="M690,319.1L702.5,318.9L728,318.2L730,369.5L691.8,370.7Z"><title>Hanson County</title></path>
+<path data-county="Harding" d="M59.8,6L122.2,8.6L167,10.2L172.5,10.3L171.5,41.5L169.1,92.4L167.6,117.9L104.8,115.6L55.4,113.6L58.9,34.7L59.4,15.2Z"><title>Harding County</title></path>
+<path data-county="Hughes" d="M419,220.1L508.1,219.8L509.6,219.8L510,268.4L505.1,272L506.6,275L513.1,276.5L516.9,282.1L510.9,285.5L498.7,280.5L486.6,281.4L480.9,271.9L485.8,265L482.3,261.4L475.9,261.2L465.3,255.3L457,252.9L449.8,252.8L435.9,248.3L433.6,236L431.4,233.3L424.6,232.9L418.2,235.3L413.3,232.8L414.1,228.3L418.6,224.8Z"><title>Hughes County</title></path>
+<path data-county="Hutchinson" d="M675.7,371.3L691.8,370.7L730,369.5L751.8,368.7L753.9,417.3L728.2,418.3L681.2,419.7L677.7,415.6L676.2,373.3Z"><title>Hutchinson County</title></path>
+<path data-county="Hyde" d="M508.1,168.4L518.6,168.4L545.9,168.2L546.1,219.6L547.6,219.5L548.2,271.3L519.1,272L510,268.4L509.6,219.8L508.1,219.8Z"><title>Hyde County</title></path>
+<path data-county="Jackson" d="M247.4,342.4L258.4,344.4L260,341.5L260.9,299.6L262.4,299.5L266.6,299.7L361.8,301L361.6,323.6L359.3,322.3L351.3,325.2L344.4,331.1L343.8,389.9L249.4,388.2L249.7,375.4L246.7,375.4Z"><title>Jackson County</title></path>
+<path data-county="Jerauld" d="M587.6,270.5L611.4,270.1L650.3,269.2L651.2,307.4L600.7,308.8L588.2,309Z"><title>Jerauld County</title></path>
+<path data-county="Jones" d="M361.8,301L363.7,301L364,275.5L435.9,275.9L435.8,323.1L438.5,323.1L438.9,342.3L435,339.4L424.8,341.5L412.6,334.5L402.2,342.8L395,341.5L395.4,339.3L395.4,339.3L392,341L388.2,334.8L385.9,335.4L382.1,330.1L375.3,325.1L373.4,328.3L368.9,322.4L361.6,323.6Z"><title>Jones County</title></path>
+<path data-county="Kingsbury" d="M699.1,216.8L737.1,215.7L775.1,214.5L777,265.4L751.7,266.5L701,268.1L700.6,268.2Z"><title>Kingsbury County</title></path>
+<path data-county="Lake" d="M751.7,266.5L777,265.4L802.3,264.4L804.4,315.5L779,316.6L753.5,317.4Z"><title>Lake County</title></path>
+<path data-county="Lawrence" d="M49.6,207.8L62.4,207.2L67.4,204.6L71.9,206.3L74.2,203.9L100.9,205.1L98.1,256.2L111,256.6L110.3,273.6L46.7,271L47,265.2Z"><title>Lawrence County</title></path>
+<path data-county="Lincoln" d="M802.7,366.8L837.5,365.3L839.5,368L837.1,372.8L845.9,380.5L846.1,394.4L840.8,395.3L843.7,400.4L843.1,405.6L852.4,405.6L853.6,416L857.3,420.3L855.6,425.8L817.9,427.5L805.2,428Z"><title>Lincoln County</title></path>
+<path data-county="Lyman" d="M480.9,271.9L486.6,281.4L498.7,280.5L510.9,285.5L516.9,282.1L513.1,276.5L506.6,275L505.1,272L510,268.4L519.1,272L522.9,278.2L521.1,286.8L526.1,292.1L533.7,293.3L542.9,300.8L542.6,309.8L543,315.8L548,320.6L542.1,330.6L537.2,333.2L537.6,343.4L532.3,346.3L532.4,350.8L541.2,350.6L544.7,356.5L545.1,361.7L551.3,368.9L549.8,373.5L549.8,373.6L524.6,373.7L515.8,373.8L515,371.7L514.7,338.3L510.1,335L508.3,340.4L507.1,335.6L501,343.1L496.1,343.1L488.8,348.2L485,344.8L474.3,345.8L473.6,343.5L462.5,346.8L454.5,343.8L452.2,346.7L450.3,342.7L445,345.2L438.9,342.3L438.5,323.1L435.8,323.1L435.9,275.9L435.9,272.1Z"><title>Lyman County</title></path>
+<path data-county="Marshall" d="M680.3,12.7L757,10.2L759,65.7L745,66.2L744.1,61.9L681.7,63.7Z"><title>Marshall County</title></path>
+<path data-county="McCook" d="M728,318.2L753.5,317.4L779,316.6L780.9,367.8L751.8,368.7L730,369.5Z"><title>McCook County</title></path>
+<path data-county="McPherson" d="M502.2,15.1L575.2,14.4L603.9,14L604.8,65.2L503.6,66.1L502.9,66.1Z"><title>McPherson County</title></path>
+<path data-county="Meade" d="M100.9,205.1L164,207.4L166.8,143.4L266.3,146.3L264.7,223.7L264.3,223.7L260.5,224.7L252.4,234.5L247.1,235.7L241.2,231.9L232.1,234.3L232.6,243L228.4,246.7L225,259.3L226.1,264.1L222.2,268L220.9,274.6L222.7,277.3L110.3,273.6L111,256.6L98.1,256.2Z"><title>Meade County</title></path>
+<path data-county="Mellette" d="M361.6,323.6L368.9,322.4L373.4,328.3L375.3,325.1L382.1,330.1L385.9,335.4L388.2,334.8L392,341L395.4,339.3L395.4,339.3L395,341.5L402.2,342.8L412.6,334.5L424.8,341.5L435,339.4L438.9,342.3L445,345.2L450.3,342.7L450.3,377.4L451.9,377.5L451.9,390.3L343.8,389.9L344.4,331.1L351.3,325.2L359.3,322.3Z"><title>Mellette County</title></path>
+<path data-county="Miner" d="M701,268.1L751.7,266.5L753.5,317.4L728,318.2L702.5,318.9Z"><title>Miner County</title></path>
+<path data-county="Minnehaha" d="M779,316.6L804.4,315.5L850.4,313.3L852.8,364.6L837.5,365.3L802.7,366.8L780.9,367.8Z"><title>Minnehaha County</title></path>
+<path data-county="Moody" d="M802.3,264.4L848.1,262.3L850.4,313.3L804.4,315.5Z"><title>Moody County</title></path>
+<path data-county="Oglala Lakota" d="M176,342.6L243.5,344.3L247.4,342.4L246.7,375.4L249.7,375.4L249.4,388.2L248.6,426.6L251.7,426.6L251.3,445.7L174.9,443.6L152.5,442.9L154.8,372.8L155.4,353.9L162.7,352.3L166.1,344.1L173.6,346.9Z"><title>Oglala Lakota County</title></path>
+<path data-county="Pennington" d="M44.8,313.2L46.7,271L110.3,273.6L222.7,277.3L220.9,274.6L222.2,268L226.1,264.1L225,259.3L228.4,246.7L232.6,243L232.1,234.3L241.2,231.9L247.1,235.7L252.4,234.5L260.5,224.7L264.3,223.7L263.4,248.3L262.4,299.5L260.9,299.6L260,341.5L258.4,344.4L247.4,342.4L243.5,344.3L176,342.6L184,330.7L188.7,326.6L189.7,318.2Z"><title>Pennington County</title></path>
+<path data-county="Perkins" d="M167.6,117.9L169.1,92.4L171.5,41.5L172.5,10.3L269,13L267.6,82.3L266.3,146.3L166.8,143.4Z"><title>Perkins County</title></path>
+<path data-county="Potter" d="M446.8,117.4L504,117.3L518.1,117.2L518.6,168.4L508.1,168.4L431.8,168.6L430,155.1L433.4,149.6L444.9,150.7L441.2,144.9L440.1,139L444.9,130.2Z"><title>Potter County</title></path>
+<path data-county="Roberts" d="M757,10.2L824.8,7.4L824.1,23.7L819.2,29.7L815.1,37.8L807.3,43.1L798.4,51.3L796.8,57.2L799.5,60L806.9,69.2L810.6,78.3L816.1,85L822.8,85.2L833,89.5L838.5,96.5L784.7,98.8L783.4,103.2L760.8,104L759,65.7Z"><title>Roberts County</title></path>
+<path data-county="Sanborn" d="M650.3,269.2L700.6,268.2L701,268.1L702.5,318.9L690,319.1L652.3,320L651.2,307.4Z"><title>Sanborn County</title></path>
+<path data-county="Spink" d="M606.6,116.2L682.7,114.9L683.1,127.8L684.2,166L684.9,166L685.6,204.4L609.8,205.8L609,167.2L607.9,167.2Z"><title>Spink County</title></path>
+<path data-county="Stanley" d="M355.4,190.3L364,191.5L367.3,193.8L378.2,187.2L387.6,185.3L390.6,188.2L399.2,187.2L408.2,192.2L410,196.6L406.6,212.7L409.2,217.2L419,220.1L418.6,224.8L414.1,228.3L413.3,232.8L418.2,235.3L424.6,232.9L431.4,233.3L433.6,236L435.9,248.3L449.8,252.8L457,252.9L465.3,255.3L475.9,261.2L482.3,261.4L485.8,265L480.9,271.9L435.9,272.1L435.9,275.9L364,275.5L351.5,275.4L351.7,249.8L352.9,249.8L353.4,198.8L355.3,198.8Z"><title>Stanley County</title></path>
+<path data-county="Sully" d="M431.8,168.6L508.1,168.4L508.1,219.8L419,220.1L409.2,217.2L406.6,212.7L410,196.6L408.2,192.2L399.2,187.2L399.6,179.8L403.7,179.5L410.5,187.4L417.6,188.7L424.7,180.6L432.2,174.7Z"><title>Sully County</title></path>
+<path data-county="Todd" d="M343.8,389.9L451.9,390.3L451.9,428.8L453.8,428.8L453.9,447.9L379.8,447.8L343.1,447.4Z"><title>Todd County</title></path>
+<path data-county="Tripp" d="M450.3,342.7L452.2,346.7L454.5,343.8L462.5,346.8L473.6,343.5L474.3,345.8L485,344.8L488.8,348.2L496.1,343.1L501,343.1L507.1,335.6L508.3,340.4L510.1,335L514.7,338.3L515,371.7L515.8,373.8L524.6,373.7L525.3,447.5L453.9,447.9L453.8,428.8L451.9,428.8L451.9,390.3L451.9,377.5L450.3,377.4Z"><title>Tripp County</title></path>
+<path data-county="Turner" d="M751.8,368.7L780.9,367.8L802.7,366.8L805.2,428L779.8,429L779.3,416.2L753.9,417.3Z"><title>Turner County</title></path>
+<path data-county="Union" d="M817.9,427.5L855.6,425.8L849.7,431L851.9,438L849,441.7L851.5,444.2L847.9,451.8L847.5,460.3L843.4,462.5L842.5,469.1L838.4,472.6L839.2,482.2L845.2,485.3L852.1,492.6L854.1,502.7L856.5,503.4L855.2,509.1L860.4,512.8L853.9,514L851.8,510.3L842.5,511.4L840,508.8L839.4,504.8L830.9,496.8L833.4,490.1L829,488.3L820.8,488.3L820.2,483.2Z"><title>Union County</title></path>
+<path data-county="Walworth" d="M429.4,66.2L502.9,66.1L503.6,66.1L504,117.3L446.8,117.4L441.2,106.9L445.6,97.5L439.7,88.3L438.6,84.1L433.4,78.3L427.9,78.7L423.4,74.8Z"><title>Walworth County</title></path>
+<path data-county="Yankton" d="M728.2,418.3L753.9,417.3L779.3,416.2L779.8,429L781.4,470.6L775.5,469L774.9,464.2L765.1,461.4L759.4,463.4L753.5,461.9L750.9,464.9L746.3,464.4L730,464.8Z"><title>Yankton County</title></path>
+<path data-county="Ziebach" d="M266.3,146.3L267.6,82.3L322,83.3L321.8,96L320.3,96L319.6,147.1L318,153.6L355.7,154.1L355.4,190.3L346.3,198L332.8,198.8L331.2,202.2L322.9,206L317.1,214.2L304,215.3L300.2,213.3L291.6,215.8L285.1,221.5L270.8,220.5L264.7,223.7Z"><title>Ziebach County</title></path>
+</svg>
+                <div class="legend"><span class="on">Proclaimed October as First Responders Appreciation Month</span><span>Not yet</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- JOIN THE MOVEMENT -->
+    <section class="section section-navy">
+        <div class="container split">
+            <div>
+                <span class="eyebrow">Join the Movement</span>
+                <h2>Bring it to your county</h2>
+                <div class="rule"></div>
+            </div>
+            <div>
+                <p class="lead">Want to see your county turn gold? A county proclamation is a simple way to tell local firefighters, law enforcement, EMTs, paramedics and 911 dispatchers that their community sees them.</p>
+                <p>Reach out and we'll share how Aurora County did it.</p>
+                <div class="btn-row">
+                    <a href="mailto:SouthDakotaSafetyDays@gmail.com" class="btn btn-gold">Email Us</a>
+                    <a href="https://www.facebook.com/profile.php?id=61577199266169" class="btn btn-light" target="_blank" rel="noopener">Message Us on Facebook</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATEWIDE CELEBRATION -->
+    <section class="section">
+        <div class="container">
+            <div class="section-head center">
+                <span class="eyebrow">October Across South
