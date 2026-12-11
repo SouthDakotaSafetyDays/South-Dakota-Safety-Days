@@ -37,7 +37,7 @@ var EMAIL     = 'SouthDakotaSafetyDays@gmail.com';
             '<div class="header-inner">' +
                 '<a href="index.html" class="brand">' +
                     '<img src="images/LOGO.png" alt="South Dakota Safety Days logo">' +
-                    '<div class="brand-name">South Dakota Safety Days<span>Aurora County · South Dakota</span></div>' +
+                    '<div class="brand-name" style="white-space:nowrap;">South Dakota<br>Safety Days<span>Aurora County · South Dakota</span></div>' +
                 '</a>' +
                 '<button class="menu-btn" type="button" aria-expanded="false" aria-controls="tabs">&#9776; Menu</button>' +
                 '<nav class="tabs" id="tabs" aria-label="Main">' + tabsHtml + '</nav>' +
