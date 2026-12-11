@@ -10,6 +10,15 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css?v=1">
+    <style>
+        /* Support page only: merch preview */
+        .merch-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+        .merch { display: block; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; text-decoration: none; transition: transform 0.2s, box-shadow 0.2s; }
+        .merch:hover { transform: translateY(-4px); box-shadow: 0 10px 24px rgba(0,0,0,0.1); }
+        .merch img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+        .merch span { display: block; padding: 14px 16px; font-weight: 700; color: var(--navy); text-align: center; }
+        @media (max-width: 900px) { .merch-grid { grid-template-columns: 1fr 1fr; } }
+    </style>
 </head>
 <body data-page="support">
 
@@ -83,26 +92,57 @@
         </div>
     </section>
 
-    <!-- VOLUNTEER & MERCH -->
+    <!-- VOLUNTEER -->
     <section class="section">
-        <div class="container grid-2">
-            <div class="card">
+        <div class="container split">
+            <div>
                 <span class="eyebrow">Volunteer</span>
-                <h3>Give us a few hours</h3>
-                <p>Safety Days needs extra hands on event weekend. Fill out a short application and we'll be in touch.</p>
+                <h2>Give us a few hours</h2>
+                <div class="rule"></div>
+            </div>
+            <div>
+                <p class="lead">Safety Days needs extra hands on event weekend. Fill out a short application and we'll be in touch.</p>
                 <div class="btn-row">
                     <a href="volunteer.html" class="btn btn-navy">Volunteer Application</a>
                 </div>
             </div>
-            <div class="card">
-                <span class="eyebrow">Merch</span>
-                <h3>Wear it proud</h3>
-                <p>T-shirts, mugs and more with the South Dakota Safety Days logo.</p>
-                <div class="btn-row">
-                    <a href="https://southdakotasafetydays.printify.me/" class="btn btn-outline" target="_blank" rel="noopener">Shop Merch</a>
-                </div>
+        </div>
+    </section>
+
+    <!-- MERCH -->
+    <section class="section section-paper">
+        <div class="container">
+            <div class="section-head center">
+                <span class="eyebrow">Merch Shop</span>
+                <h2>Wear it proud</h2>
+                <div class="rule"></div>
+                <p class="lead">Shirts made for the people who answer the call, and the families who love them.</p>
+            </div>
+            <div class="merch-grid">
+                <a class="merch" href="https://southdakotasafetydays.printify.me/" target="_blank" rel="noopener">
+                    <img src="images/merch-1.jpg" alt="Red t-shirt with a firefighter-themed Christmas tree design" loading="lazy">
+                    <span>Firefighter Christmas Tee</span>
+                </a>
+                <a class="merch" href="https://southdakotasafetydays.printify.me/" target="_blank" rel="noopener">
+                    <img src="images/merch-2.jpg" alt="Maroon t-shirt with a police-themed Christmas tree design" loading="lazy">
+                    <span>Law Enforcement Christmas Tee</span>
+                </a>
+                <a class="merch" href="https://southdakotasafetydays.printify.me/" target="_blank" rel="noopener">
+                    <img src="images/merch-3.jpg" alt="White t-shirt with an EMS-themed Christmas tree design" loading="lazy">
+                    <span>EMS Christmas Tee</span>
+                </a>
+                <a class="merch" href="https://southdakotasafetydays.printify.me/" target="_blank" rel="noopener">
+                    <img src="images/merch-4.jpg" alt="Pink t-shirt with a 911 dispatcher-themed Christmas tree design" loading="lazy">
+                    <span>911 Dispatcher Christmas Tee</span>
+                </a>
+            </div>
+            <div class="btn-row" style="justify-content:center;">
+                <a href="https://southdakotasafetydays.printify.me/" class="btn btn-gold" target="_blank" rel="noopener">Shop All Merch</a>
             </div>
         </div>
+    </section>
+
+    <section class="section" style="padding-top:0;">
         <div class="container">
             <p class="disclosure">South Dakota Safety Days is organized by TilTechDoUsPart LLC, a for-profit limited liability company. Sponsorships, vendor tables and event payments go to the LLC to run the event. They are not charitable contributions and are not tax deductible. Payments are processed securely through PayPal.</p>
         </div>
