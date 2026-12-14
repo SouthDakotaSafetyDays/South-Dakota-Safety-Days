@@ -1,194 +1,203 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About | South Dakota Safety Days</title>
-    <meta name="description" content="Why South Dakota Safety Days exists, and how Aurora County became the first county in South Dakota to proclaim October as First Responders Appreciation Month. See the official proclamations.">
-    <link rel="canonical" href="https://southdakotasafetydays.com/about.html">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=1">
-    <style>
-        /* About page only: proclamations, photo gallery, enlarged view */
-        .proc-img { background: var(--paper); border: 1px solid var(--line); padding: 18px; cursor: zoom-in; margin: -30px -28px 22px; border-radius: var(--radius) var(--radius) 0 0; }
-        .proc-img img { width: 100%; height: auto; box-shadow: 0 4px 14px rgba(0,0,0,0.15); }
-        .proc-tap { font-size: 14px; color: var(--muted); margin-top: auto; padding-top: 12px; }
-        .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 14px; }
-        .gallery button { padding: 0; border: none; background: none; cursor: zoom-in; border-radius: var(--radius); overflow: hidden; height: 200px; }
-        .gallery img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s; }
-        .gallery button:hover img { transform: scale(1.05); }
-        .lightbox { display: none; position: fixed; inset: 0; background: rgba(5,12,28,0.94); z-index: 2000; align-items: center; justify-content: center; padding: 30px; }
-        .lightbox.open { display: flex; }
-        .lightbox img { max-width: 100%; max-height: 90vh; }
-        .lightbox-close { position: absolute; top: 14px; right: 22px; color: var(--gold-light); font-size: 2.6rem; background: none; border: none; cursor: pointer; line-height: 1; }
-        @media (max-width: 640px) { .gallery { grid-template-columns: 1fr 1fr; } .gallery button { height: 150px; } }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About | South Dakota Safety Days</title>
+<meta name="description" content="Why South Dakota Safety Days exists, and how Aurora County became the first county in South Dakota to proclaim October as First Responders Appreciation Month. See the official proclamations.">
+<link rel="canonical" href="https://southdakotasafetydays.com/about.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=1">
+<style>
+/* About page only: proclamations, photo gallery, enlarged view */
+.proc-img { background: var(--paper); border: 1px solid var(--line); padding: 18px; cursor: zoom-in; margin: -30px -28px 22px; border-radius: var(--radius) var(--radius) 0 0; }
+.proc-img img { width: 100%; height: auto; box-shadow: 0 4px 14px rgba(0,0,0,0.15); }
+.proc-tap { font-size: 14px; color: var(--muted); margin-top: auto; padding-top: 12px; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 14px; }
+.gallery button { padding: 0; border: none; background: none; cursor: zoom-in; border-radius: var(--radius); overflow: hidden; height: 200px; }
+.gallery img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s; }
+.gallery button:hover img { transform: scale(1.05); }
+.lightbox { display: none; position: fixed; inset: 0; background: rgba(5,12,28,0.94); z-index: 2000; align-items: center; justify-content: center; padding: 30px; }
+.lightbox.open { display: flex; }
+.lightbox img { max-width: 100%; max-height: 90vh; }
+.lightbox-close { position: absolute; top: 14px; right: 22px; color: var(--gold-light); font-size: 2.6rem; background: none; border: none; cursor: pointer; line-height: 1; }
+@media (max-width: 640px) { .gallery { grid-template-columns: 1fr 1fr; } .gallery button { height: 150px; } }
+</style>
 </head>
 <body data-page="about">
 
-    <header id="site-header"></header>
+<header id="site-header"></header>
 
-    <section class="page-hero">
-        <div class="container">
-            <span class="eyebrow">About</span>
-            <h1>Our Story</h1>
-            <p>Aurora County led the way. South Dakota followed.</p>
-        </div>
-    </section>
+<section class="page-hero">
+<div class="container">
+<span class="eyebrow">About</span>
+<h1>Our Story</h1>
+<p>Aurora County led the way. South Dakota followed.</p>
+</div>
+</section>
 
-    <!-- MISSION -->
-    <section class="section">
-        <div class="container split">
-            <div>
-                <span class="eyebrow">Our Mission</span>
-                <h2>Safety, preparedness and a real thank you</h2>
-                <div class="rule"></div>
-            </div>
-            <div>
-                <p class="lead">South Dakota Safety Days is a yearly community event focused on safety awareness and education.</p>
-                <p>It brings first responders, families and local businesses together in one place. Kids meet the crews. Adults learn skills like stopping a bleed or using a fire extinguisher. And the people who answer our 911 calls get thanked face to face.</p>
-                <p>Safety Days started in Aurora County, but the people we honor serve all of South Dakota. Our goal is to grow this into a statewide celebration of firefighters, law enforcement officers, EMTs, paramedics and 911 dispatchers, with more counties joining every year.</p>
-            </div>
-        </div>
-    </section>
+<!-- MISSION -->
+<section class="section">
+<div class="container split">
+<div>
+<span class="eyebrow">Our Mission</span>
+<h2>Safety, preparedness and a real thank you</h2>
+<div class="rule"></div>
+</div>
+<div>
+<p class="lead">South Dakota Safety Days is a yearly community event focused on safety awareness and education.</p>
+<p>It brings first responders, families and local businesses together in one place. Kids meet the crews. Adults learn skills like stopping a bleed or using a fire extinguisher. And the people who answer our 911 calls get thanked face to face.</p>
+<p>Safety Days started in Aurora County, but the people we honor serve all of South Dakota. Our goal is to grow this into a statewide celebration of firefighters, law enforcement officers, EMTs, paramedics and 911 dispatchers, with more counties joining every year.</p>
+</div>
+</div>
+</section>
 
-    <!-- HOW IT STARTED -->
-    <section class="section section-paper" id="proclamations">
-        <div class="container split">
-            <div>
-                <span class="eyebrow">Aurora County Led the Way</span>
-                <h2>How it started</h2>
-                <div class="rule"></div>
-                <p>In November 2025, Aurora County became the first county in South Dakota to officially proclaim October as First Responders Appreciation Month. It was a small county making a big statement: the firefighters, law enforcement officers, EMTs, paramedics and 911 dispatchers who show up at all hours deserve to be recognized by name.</p>
-                <p>Two months later, on January 21, 2026, Governor Larry Rhoden signed a proclamation designating October 2026 as First Responders Appreciation Month for the entire State of South Dakota. What started at a county courthouse in Plankinton now stands for all 66 counties.</p>
-                <p>South Dakota Safety Days exists to honor that commitment and to give our communities a place to say thank you in person.</p>
-            </div>
-            <div class="timeline">
-                <div class="tl">
-                    <div class="tl-date">November 2025</div>
-                    <h4>Aurora County goes first</h4>
-                    <p>Aurora County becomes the first county in South Dakota to proclaim October as First Responders Appreciation Month.</p>
-                </div>
-                <div class="tl">
-                    <div class="tl-date">January 21, 2026</div>
-                    <h4>The state follows</h4>
-                    <p>Governor Larry Rhoden signs a statewide proclamation naming October 2026 First Responders Appreciation Month across South Dakota.</p>
-                </div>
-                <div class="tl">
-                    <div class="tl-date">October 9 &amp; 10, 2026</div>
-                    <h4>The first Safety Days</h4>
-                    <p>Our first event takes place in Plankinton. <a href="past-events.html">See the recap</a>.</p>
-                </div>
-                <div class="tl">
-                    <div class="tl-date">October 2027</div>
-                    <h4>On to White Lake</h4>
-                    <p>Year two moves to White Lake. <a href="event-info.html">Get the details</a>.</p>
-                </div>
-            </div>
-        </div>
-    </section>
+<!-- HOW IT STARTED -->
+<section class="section section-paper" id="proclamations">
+<div class="container split">
+<div>
+<span class="eyebrow">Aurora County Led the Way</span>
+<h2>How it started</h2>
+<div class="rule"></div>
+<p>In November 2025, Aurora County became the first county in South Dakota to officially proclaim October as First Responders Appreciation Month. It was a small county making a big statement: the firefighters, law enforcement officers, EMTs, paramedics and 911 dispatchers who show up at all hours deserve to be recognized by name.</p>
+<p>Two months later, on January 21, 2026, Governor Larry Rhoden signed a proclamation designating October 2026 as First Responders Appreciation Month for the entire State of South Dakota. What started at a county courthouse in Plankinton now stands for all 66 counties.</p>
+<p>South Dakota Safety Days exists to honor that commitment and to give our communities a place to say thank you in person.</p>
+</div>
+<div class="timeline">
+<div class="tl">
+<div class="tl-date">November 2025</div>
+<h4>Aurora County goes first</h4>
+<p>Aurora County becomes the first county in South Dakota to proclaim October as First Responders Appreciation Month.</p>
+</div>
+<div class="tl">
+<div class="tl-date">January 21, 2026</div>
+<h4>The state follows</h4>
+<p>Governor Larry Rhoden signs a statewide proclamation naming October 2026 First Responders Appreciation Month across South Dakota.</p>
+</div>
+<div class="tl">
+<div class="tl-date">October 9 &amp; 10, 2026</div>
+<h4>The first Safety Days</h4>
+<p>Our first event takes place in Plankinton. <a href="past-events.html">See the recap</a>.</p>
+</div>
+<div class="tl">
+<div class="tl-date">October 2027</div>
+<h4>On to White Lake</h4>
+<p>Year two moves to White Lake. <a href="event-info.html">Get the details</a>.</p>
+</div>
+</div>
+</div>
+</section>
 
-    <!-- PROCLAMATIONS -->
-    <section class="section">
-        <div class="container">
-            <div class="section-head center">
-                <span class="eyebrow">The Official Documents</span>
-                <h2>The Proclamations</h2>
-                <div class="rule"></div>
-            </div>
-            <div class="grid-2">
-                <article class="card gold-top">
-                    <div class="proc-img" data-full="images/proclamation-aurora.jpg">
-                        <img src="images/proclamation-aurora.jpg" alt="Aurora County proclamation designating October as First Responders Appreciation Month">
-                    </div>
-                    <div class="card-day">Where it started · November 2025</div>
-                    <h3>Aurora County Proclamation</h3>
-                    <p>The first county proclamation of its kind in South Dakota, adopted by the Aurora County Commission. It recognizes the courage and daily service of local first responders and sets a precedent we hope every county in the state will follow.</p>
-                    <div class="proc-tap">Click the image to see it full size.</div>
-                </article>
-                <article class="card gold-top">
-                    <div class="proc-img" data-full="images/proclamation-state.jpg">
-                        <img src="images/proclamation-state.jpg" alt="State of South Dakota proclamation signed by Governor Larry Rhoden">
-                    </div>
-                    <div class="card-day">Statewide · January 21, 2026</div>
-                    <h3>State of South Dakota Proclamation</h3>
-                    <p>Signed by Governor Larry Rhoden, this proclamation designates October 2026 as First Responders Appreciation Month across South Dakota, extending Aurora County's leadership to every community in the state.</p>
-                    <div class="proc-tap">Click the image to see it full size.</div>
-                </article>
-            </div>
-        </div>
-    </section>
+<!-- PROCLAMATIONS -->
+<section class="section">
+<div class="container">
+<div class="section-head center">
+<span class="eyebrow">The Official Documents</span>
+<h2>The Proclamations</h2>
+<div class="rule"></div>
+</div>
+<div class="grid-2">
+<article class="card gold-top">
+<div class="proc-img" data-full="images/proclamation-aurora.jpg">
+<img src="images/proclamation-aurora.jpg" alt="Aurora County proclamation designating October as First Responders Appreciation Month">
+</div>
+<div class="card-day">Where it started · November 2025</div>
+<h3>Aurora County Proclamation</h3>
+<p>The first county proclamation of its kind in South Dakota, adopted by the Aurora County Commission. It recognizes the courage and daily service of local first responders and sets a precedent we hope every county in the state will follow.</p>
+<div class="proc-tap">Click the image to see it full size.</div>
+</article>
+<article class="card gold-top">
+<div class="proc-img" data-full="images/proclamation-state.jpg">
+<img src="images/proclamation-state.jpg" alt="State of South Dakota proclamation signed by Governor Larry Rhoden">
+</div>
+<div class="card-day">Statewide · January 21, 2026</div>
+<h3>State of South Dakota Proclamation</h3>
+<p>Signed by Governor Larry Rhoden, this proclamation designates October 2026 as First Responders Appreciation Month across South Dakota, extending Aurora County's leadership to every community in the state.</p>
+<div class="proc-tap">Click the image to see it full size.</div>
+</article>
+</div>
+<article class="card gold-top" style="max-width:620px;margin:30px auto 0;">
+<div class="proc-img" data-full="images/governor-letter.jpg">
+<img src="images/governor-letter.jpg" alt="Letter from Governor Larry Rhoden to Aurora County first responders">
+</div>
+<div class="card-day">Awards Ceremony · October 10, 2026</div>
+<h3>A Letter from Governor Larry Rhoden</h3>
+<p>Governor Rhoden couldn't make it to our awards ceremony, so he sent a letter to the Aurora County Commissioners, our first responders and the people of Aurora County. Melissa Davis read it out loud at the ceremony.</p>
+<div class="proc-tap">Click the image to see it full size.</div>
+</article>
+</div>
+</section>
 
-    <!-- FIRST RESPONDERS GALLERY -->
-    <section class="section section-paper">
-        <div class="container">
-            <div class="section-head center">
-                <span class="eyebrow">The People We Honor</span>
-                <h2>Aurora County First Responders</h2>
-                <div class="rule"></div>
-            </div>
-            <div class="gallery" id="gallery"></div>
-        </div>
-    </section>
+<!-- FIRST RESPONDERS GALLERY -->
+<section class="section section-paper">
+<div class="container">
+<div class="section-head center">
+<span class="eyebrow">The People We Honor</span>
+<h2>Aurora County First Responders</h2>
+<div class="rule"></div>
+</div>
+<div class="gallery" id="gallery"></div>
+</div>
+</section>
 
-    <!-- ORGANIZER -->
-    <section class="section">
-        <div class="container split">
-            <div>
-                <span class="eyebrow">Who Runs It</span>
-                <h2>Organized locally</h2>
-                <div class="rule"></div>
-            </div>
-            <div>
-                <p>South Dakota Safety Days is organized by TilTechDoUsPart LLC, based in Plankinton, South Dakota.</p>
-                <ul class="details">
-                    <li><strong>Organizer</strong><span>TilTechDoUsPart LLC</span></li>
-                    <li><strong>Mailing address</strong><span>P.O. Box 391, Plankinton, SD 57368</span></li>
-                    <li><strong>Email</strong><span><a href="mailto:SouthDakotaSafetyDays@gmail.com">SouthDakotaSafetyDays@gmail.com</a></span></li>
-                </ul>
-                <p class="disclosure">TilTechDoUsPart LLC is a for-profit limited liability company. Sponsorships and event payments go to the LLC to run the event. They are not charitable contributions and are not tax deductible.</p>
-            </div>
-        </div>
-    </section>
+<!-- ORGANIZER -->
+<section class="section">
+<div class="container split">
+<div>
+<span class="eyebrow">Who Runs It</span>
+<h2>Organized locally</h2>
+<div class="rule"></div>
+</div>
+<div>
+<p>South Dakota Safety Days is organized by TilTechDoUsPart LLC, based in Plankinton, South Dakota.</p>
+<ul class="details">
+<li><strong>Organizer</strong><span>TilTechDoUsPart LLC</span></li>
+<li><strong>Mailing address</strong><span>P.O. Box 391, Plankinton, SD 57368</span></li>
+<li><strong>Email</strong><span><a href="mailto:SouthDakotaSafetyDays@gmail.com">SouthDakotaSafetyDays@gmail.com</a></span></li>
+</ul>
+<p class="disclosure">TilTechDoUsPart LLC is a for-profit limited liability company. Sponsorships and event payments go to the LLC to run the event. They are not charitable contributions and are not tax deductible.</p>
+</div>
+</div>
+</section>
 
-    <footer id="site-footer"></footer>
+<footer id="site-footer"></footer>
 
-    <div class="lightbox" id="lightbox">
-        <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
-        <img id="lightboxImg" src="" alt="Enlarged view">
-    </div>
+<div class="lightbox" id="lightbox">
+<button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+<img id="lightboxImg" src="" alt="Enlarged view">
+</div>
 
-    <script src="site.js?v=1"></script>
-    <script>
-        /* Photo gallery: fr1.jpg to fr17.jpg. To add more photos, raise the number 17. */
-        var PHOTO_COUNT = 17;
-        var gallery = document.getElementById('gallery');
-        var html = '';
-        for (var i = 1; i <= PHOTO_COUNT; i++) {
-            html += '<button type="button" data-full="images/fr' + i + '.jpg"><img src="images/fr' + i + '.jpg" alt="Aurora County first responders, photo ' + i + '" loading="lazy"></button>';
-        }
-        gallery.innerHTML = html;
+<script src="site.js?v=1"></script>
+<script>
+/* Photo gallery: fr1.jpg to fr17.jpg. To add more photos, raise the number 17. */
+var PHOTO_COUNT = 17;
+var gallery = document.getElementById('gallery');
+var html = '';
+for (var i = 1; i <= PHOTO_COUNT; i++) {
+html += '<button type="button" data-full="images/fr' + i + '.jpg"><img src="images/fr' + i + '.jpg" alt="Aurora County first responders, photo ' + i + '" loading="lazy"></button>';
+}
+gallery.innerHTML = html;
 
-        /* Hide any photo that hasn't been uploaded */
-        gallery.querySelectorAll('img').forEach(function (img) {
-            img.addEventListener('error', function () { img.parentElement.style.display = 'none'; });
-        });
+/* Hide any photo that hasn't been uploaded */
+gallery.querySelectorAll('img').forEach(function (img) {
+img.addEventListener('error', function () { img.parentElement.style.display = 'none'; });
+});
 
-        /* Enlarged view */
-        var lb = document.getElementById('lightbox');
-        var lbImg = document.getElementById('lightboxImg');
-        document.addEventListener('click', function (e) {
-            var el = e.target.closest('[data-full]');
-            if (!el) return;
-            lbImg.src = el.getAttribute('data-full');
-            lb.classList.add('open');
-        });
-        function closeLb() { lb.classList.remove('open'); lbImg.src = ''; }
-        document.getElementById('lightboxClose').addEventListener('click', closeLb);
-        lb.addEventListener('click', function (e) { if (e.target === lb) closeLb(); });
-        document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeLb(); });
-    </script>
+/* Enlarged view */
+var lb = document.getElementById('lightbox');
+var lbImg = document.getElementById('lightboxImg');
+document.addEventListener('click', function (e) {
+var el = e.target.closest('[data-full]');
+if (!el) return;
+lbImg.src = el.getAttribute('data-full');
+lb.classList.add('open');
+});
+function closeLb() { lb.classList.remove('open'); lbImg.src = ''; }
+document.getElementById('lightboxClose').addEventListener('click', closeLb);
+lb.addEventListener('click', function (e) { if (e.target === lb) closeLb(); });
+document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeLb(); });
+</script>
 </body>
 </html>
