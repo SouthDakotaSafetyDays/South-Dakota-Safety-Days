@@ -9,6 +9,7 @@ var TABS = [
     { name: 'Event Info',  link: 'event-info.html',       page: 'event' },
     { name: 'Past Events', link: 'past-events.html',      page: 'past' },
     { name: 'Across SD',   link: 'across-sd.html',        page: 'across' },
+    { name: 'Step Up',     link: 'step-up.html',          page: 'stepup' },
     { name: 'Support',     link: 'support.html',          page: 'support', gold: true },
     { name: 'Resources',   link: 'safety-resources.html', page: 'resources' },
     { name: 'Contact',     link: 'contact.html',          page: 'contact' }
