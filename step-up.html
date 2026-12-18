@@ -45,8 +45,8 @@
         .ded .name { font-family: var(--head); font-size: 2.2rem; text-transform: uppercase; line-height: 1.1; }
         .ded p { color: #c4ccdc; margin: 8px 0 0; }
         .ded a { color: var(--gold-light); }
-        .cta { display: flex; gap: 10px; margin-top: 20px; }
-        .cta a { flex: 1; text-align: center; padding: 15px; border-radius: 14px; font-weight: 700; text-decoration: none; }
+        .cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+        .cta a { flex: 1 1 140px; text-align: center; padding: 15px; border-radius: 14px; font-weight: 700; text-decoration: none; }
         .tag { text-align: center; color: var(--gold-light); font-family: var(--head); font-size: 1.5rem; letter-spacing: 1px; margin-top: 28px; }
         @media (prefers-reduced-motion: reduce) { .badge, .bar i { transition: none; } a.badge:hover { transform: none; } }
     </style>
@@ -104,14 +104,15 @@
             </div>
 
             <div class="ded">
-                <span class="kick">DEDICATED TO</span>
+                <span class="kick">BASED ON THE SENIOR PROJECT OF</span>
                 <div class="name">Veronika Hurst</div>
-                <p>Her senior project for Safety Days helped get this information out to students across South Dakota.</p>
+                <p>This page grew out of Veronika's senior project for South Dakota Safety Days, sharing what it takes to become a first responder with students across the state.</p>
                 <p>High school student? Do your senior project with us. <a href="mailto:SouthDakotaSafetyDays@gmail.com?subject=Senior%20project">Email us</a>.</p>
             </div>
 
             <div class="cta">
                 <a href="https://www.instagram.com/southdakotasafetydays/" target="_blank" rel="noopener" style="background:#fff;color:#0b1a30;">DM us on Instagram</a>
+                <a href="https://www.facebook.com/profile.php?id=61577199266169" target="_blank" rel="noopener" style="background:#1877f2;color:#fff;">Message us on Facebook</a>
                 <a href="mailto:SouthDakotaSafetyDays@gmail.com" style="background:#1c2e55;color:#fff;">Email us</a>
             </div>
 
@@ -148,7 +149,7 @@
                 var r = R[best];
                 var h = '<span class="kick">YOUR FIT</span><p class="q" style="font-size:2rem;font-family:var(--head);text-transform:uppercase;">' + r[0] + '</p>';
                 h += r[1] ? '<a class="quizbtn" style="text-decoration:none;" href="' + r[1] + '"><strong>Open the ' + r[0] + ' badge &rarr;</strong></a>'
-                          : '<p style="color:#c4ccdc;">The ' + r[0] + ' page is coming soon. Follow us on Instagram so you don\'t miss it.</p>';
+                          : '<p style="color:#c4ccdc;">The ' + r[0] + ' page is coming soon. Follow us on Instagram or Facebook so you don\'t miss it.</p>';
                 h += '<button class="a" type="button" onclick="startQuiz()" style="margin-top:12px;">Take it again</button>';
                 box.innerHTML = h;
             }
