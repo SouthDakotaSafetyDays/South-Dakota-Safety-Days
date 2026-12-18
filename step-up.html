@@ -60,13 +60,14 @@ a.badge:hover { transform: scale(1.04); border-color: var(--gold-light); color: 
 .swipe { display: none; }
 }
 .reel em { font-style: normal; color: var(--gold-light); font-size: 12px; letter-spacing: 1px; }
-.ded { margin-top: 40px; background: #13213f; border-top: 4px solid var(--gold-light); border-radius: 18px; padding: 22px; }
-.ded-photo { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
-.ded-photo img { width: 150px; height: auto; flex-shrink: 0; border-radius: 10px; }
-.ded .ded-photo .cap { font-size: 12px; line-height: 1.4; color: #8e9ab3; margin: 0; }
+.ded { margin-top: 16px; background: #13213f; border-top: 4px solid var(--gold-light); border-radius: 18px; padding: 22px; }
+.pics { display: flex; gap: 10px; }
+.pics img { width: calc(50% - 5px); max-width: 240px; aspect-ratio: 4 / 3; object-fit: cover; object-position: top; border-radius: 10px; }
+.ded .cap { font-size: 12px; line-height: 1.4; color: #8e9ab3; margin: 6px 0 16px; }
 .ded .name { font-family: var(--head); font-size: 2.2rem; text-transform: uppercase; line-height: 1.1; }
 .ded p { color: #c4ccdc; margin: 8px 0 0; }
-.ded a { color: var(--gold-light); }
+.invite { color: #c4ccdc; margin-top: 18px; }
+.invite a { color: var(--gold-light); }
 .cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
 .cta a { flex: 1 1 140px; text-align: center; padding: 15px; border-radius: 14px; font-weight: 700; text-decoration: none; }
 .tag { text-align: center; color: var(--gold-light); font-family: var(--head); font-size: 1.5rem; letter-spacing: 1px; margin-top: 28px; }
@@ -127,16 +128,32 @@ a.badge:hover { transform: scale(1.04); border-color: var(--gold-light); color: 
 <div class="reel" style="background-image:url(images/reel-911.jpg)"><i class="play"></i><em>COMING SOON</em><span>A night on the 911 line</span></div>
 </div>
 
+<h2>Built by students</h2>
+<p class="lead">Two high school seniors have done their senior projects with South Dakota Safety Days. This is their page too.</p>
+
 <div class="ded">
-<div class="ded-photo">
+<div class="pics">
+<img src="images/veronika-boards.jpg" alt="Veronika's law enforcement, EMT and firefighter career boards at Safety Days 2026">
 <img src="images/veronika-tv.jpg" alt="Conrad Weaver, Sheriff Roman Briggs, Magdalena Popek-Hurst and Veronika Hurst on Dakota News Now">
-<p class="cap">On Dakota News Now's Small Town Spotlight, from left: Conrad Weaver, director of PTSD 911; Aurora County Sheriff Roman Briggs, Veronika's mentor; event organizer Magdalena Popek-Hurst; and Veronika Hurst.</p>
 </div>
-<span class="kick">Senior project by</span>
+<p class="cap">Left: Veronika's police, EMT and firefighter career boards at Safety Days 2026. Right: on Dakota News Now's Small Town Spotlight, from left, Conrad Weaver, director of PTSD 911; Aurora County Sheriff Roman Briggs, Veronika's mentor; event organizer Magdalena Popek-Hurst; and Veronika.</p>
+<span class="kick">Senior project · Step Up</span>
 <div class="name">Veronika Hurst</div>
 <p>This page started as Veronika's senior project for South Dakota Safety Days. She wanted students across the state to know what it takes to become a first responder.</p>
-<p>High school student? Do your senior project with us. <a href="mailto:SouthDakotaSafetyDays@gmail.com?subject=Senior%20project">Email us</a>.</p>
 </div>
+
+<div class="ded">
+<div class="pics">
+<img src="images/megan-title.jpg" alt="Megan Faulhaber presenting her Stay Safe SD senior project">
+<img src="images/megan.jpg" style="object-position: bottom" alt="Megan Faulhaber demonstrating a tourniquet on a training arm">
+</div>
+<p class="cap">Megan presenting Stay Safe SD, and showing how to use a tourniquet.</p>
+<span class="kick">Senior project · Stay Safe SD</span>
+<div class="name">Megan Faulhaber</div>
+<p>Megan's senior project, Stay Safe SD, focused on Stop the Bleed and helped get the first Safety Days ready. She also learned to put together real event paperwork, like a waiver and sign-up sheet.</p>
+</div>
+
+<p class="invite">High school student? Do your senior project with us. <a href="mailto:SouthDakotaSafetyDays@gmail.com?subject=Senior%20project">Email us</a>.</p>
 
 <div class="cta">
 <a href="https://www.instagram.com/southdakotasafetydays/" target="_blank" rel="noopener" style="background:#fff;color:#0b1a30;">DM us on Instagram</a>
