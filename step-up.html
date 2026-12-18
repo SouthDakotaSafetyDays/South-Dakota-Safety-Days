@@ -54,6 +54,8 @@
         .reel.you { background: #2a1f0a; border: 2px dashed var(--gold-light); }
         .reel em { font-style: normal; color: var(--gold-light); font-size: 12px; letter-spacing: 1px; }
         .ded { margin-top: 40px; background: #13213f; border-top: 4px solid var(--gold-light); border-radius: 18px; padding: 22px; }
+        .ded img { display: block; width: 100%; height: auto; border-radius: 12px; margin-bottom: 8px; }
+        .ded .cap { font-size: 14px; color: #8e9ab3; margin: 0 0 18px; }
         .ded .name { font-family: var(--head); font-size: 2.2rem; text-transform: uppercase; line-height: 1.1; }
         .ded p { color: #c4ccdc; margin: 8px 0 0; }
         .ded a { color: var(--gold-light); }
@@ -109,15 +111,17 @@
 
             <h2>Real talk</h2>
             <div class="reels">
-                <div class="reel you"><svg class="ri" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4zM12 17a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/></svg><em>YOUR STORY HERE</em>Be on this page. DM us a 30-second video.</div>
-                <div class="reel" style="background:#1c3a78;"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 7v10l8-5z" fill="#0b1a30"/></svg></span><svg class="ri" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg><em>COMING SOON</em>A day with a deputy</div>
+                <div class="reel you" style="background:linear-gradient(to bottom, rgba(11,26,48,.1) 35%, rgba(11,26,48,.95)), #2a1f0a url(images/reel-you.jpg) center/cover;"><em>YOUR STORY HERE</em>Be on this page. DM us a 30-second video.</div>
+                <div class="reel" style="background:linear-gradient(to bottom, rgba(11,26,48,.1) 35%, rgba(11,26,48,.95)), #1c3a78 url(images/reel-police.jpg) center/cover;"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 7v10l8-5z" fill="#0b1a30"/></svg></span><em>COMING SOON</em>A day with a deputy</div>
                 <div class="reel" style="background:linear-gradient(to bottom, rgba(11,26,48,.1) 35%, rgba(11,26,48,.95)), #1c2e55 url(images/reel-fire.jpg) center/cover;"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 7v10l8-5z" fill="#0b1a30"/></svg></span><em>COMING SOON</em>Why I volunteer</div>
                 <div class="reel" style="background:linear-gradient(to bottom, rgba(11,26,48,.1) 35%, rgba(11,26,48,.95)), #1c2e55 url(images/reel-ems.jpg) center/cover;"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 7v10l8-5z" fill="#0b1a30"/></svg></span><em>COMING SOON</em>My first ambulance call</div>
                 <div class="reel" style="background:linear-gradient(to bottom, rgba(11,26,48,.1) 35%, rgba(11,26,48,.95)), #1c2e55 url(images/reel-911.jpg) center/cover;"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 7v10l8-5z" fill="#0b1a30"/></svg></span><em>COMING SOON</em>A night on the 911 line</div>
             </div>
 
             <div class="ded">
-                <span class="kick">Based on the senior project of</span>
+                <img src="images/veronika-tv.jpg" alt="Veronika Hurst on Dakota News Now's Small Town Spotlight with Aurora County Sheriff Roman Briggs, promoting South Dakota Safety Days">
+                <p class="cap">Veronika on Dakota News Now's Small Town Spotlight with her mentor, Aurora County Sheriff Roman Briggs.</p>
+                <span class="kick">Senior project by</span>
                 <div class="name">Veronika Hurst</div>
                 <p>This page started as Veronika's senior project for South Dakota Safety Days. She wanted students across the state to know what it takes to become a first responder.</p>
                 <p>High school student? Do your senior project with us. <a href="mailto:SouthDakotaSafetyDays@gmail.com?subject=Senior%20project">Email us</a>.</p>
