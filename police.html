@@ -27,16 +27,21 @@
         .menu a i { font-style: normal; width: 32px; height: 32px; flex-shrink: 0; border-radius: 50%; background: var(--gold-light); color: #0b1a30; display: flex; align-items: center; justify-content: center; }
         .menu a:hover { background: #1c2e55; color: #fff; }
         .hint { color: #8e9ab3; font-size: 14px; text-align: center; margin: 26px 0 10px; }
-        .deck { display: flex; align-items: flex-start; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; scrollbar-width: none; }
+        .deck { display: flex; align-items: stretch; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; scrollbar-width: none; }
         .deck::-webkit-scrollbar { display: none; }
-        .card2 { flex: 0 0 88%; max-width: 520px; scroll-snap-align: center; background: #1c3a78; border-radius: 22px; padding: 22px; box-sizing: border-box; scroll-margin-top: 90px; }
+        .card2 { flex: 0 0 88%; max-width: 520px; scroll-snap-align: center; background: #1c3a78; border-radius: 22px; padding: 22px; box-sizing: border-box; scroll-margin-top: 90px; display: flex; flex-direction: column; }
         .card2 .kick { color: var(--gold-light); font-weight: 700; font-size: 13px; letter-spacing: 2px; }
         .card2 h2 { font-size: 2.3rem; margin: 4px 0 14px; line-height: 1; }
         .card2 ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
         .card2 li { background: rgba(10,20,40,.45); border-radius: 12px; padding: 12px 14px; font-size: 17px; font-weight: 600; line-height: 1.35; }
         .card2 li small { display: block; color: #c4ccdc; font-weight: 400; font-size: 15px; }
         .card2 a { color: var(--gold-light); }
-        .card2 .src { display: inline-block; margin-top: 14px; font-weight: 700; }
+        .card2 .src { display: inline-block; margin-top: auto; padding-top: 14px; font-weight: 700; }
+        @media (min-width: 700px) {
+            .deck { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); overflow: visible; margin-top: 24px; }
+            .card2 { max-width: none; }
+            .hint { display: none; }
+        }
         .box { background: #13213f; border-radius: 18px; padding: 22px; margin-top: 28px; }
         .box h3 { font-size: 1.7rem; }
         .box ul { margin: 8px 0 0 20px; color: #c4ccdc; }
@@ -79,9 +84,9 @@
                         <li>High school diploma or GED</li>
                         <li>Pass a background check, medical exam and interview</li>
                         <li>No illegal drug use in the past year<small>That includes marijuana.</small></li>
-                        <li>No felony record</li>
+                        <li>No felony convictions</li>
                     </ul>
-                    <a class="src" href="https://atg.sd.gov/LawEnforcement/Training/Certification/basic.aspx" target="_blank" rel="noopener">Official state rules &rarr;</a>
+                    <a class="src" href="https://sdlegislature.gov/Rules/Administrative/02:01:02" target="_blank" rel="noopener">Official state rules &rarr;</a>
                 </section>
 
                 <section class="card2" id="train">
@@ -99,9 +104,9 @@
                     <span class="kick">STEP 3 OF 4</span>
                     <h2>Jobs near you</h2>
                     <ul>
-                        <li>Aurora County Sheriff's Office<small>401 N. Main St., Plankinton. Stop in and ask about openings.</small></li>
+                        <li><a href="https://www.facebook.com/p/Aurora-County-Sheriffs-Office-100069291456369/" target="_blank" rel="noopener">Aurora County Sheriff's Office</a><small>Facebook page · 401 N. Main St., Plankinton. Stop in and ask about openings.</small></li>
                         <li><a href="https://sully.sdcounty.gov/offices/registerofdeeds/sheriff/" target="_blank" rel="noopener">Sully County Sheriff's Office</a><small>Onida · 605-258-2244</small></li>
-                        <li><a href="https://bhr.sd.gov/lejobs" target="_blank" rel="noopener">State law enforcement jobs</a><small>Highway Patrol, conservation officers, park rangers and corrections.</small></li>
+                        <li><a href="https://www.sd.gov/dps?id=cs_kb_article_view&amp;sysparm_article=KB0043728" target="_blank" rel="noopener">SD Highway Patrol careers</a><small>Statewide. Check the page to see if applications are open.</small></li>
                     </ul>
                 </section>
 
@@ -110,12 +115,11 @@
                     <h2>Pay &amp; real life</h2>
                     <ul>
                         <li>It's a paid job<small>Departments hire full-time and part-time officers.</small></li>
-                        <li>State troopers: $30.46 an hour<small>From the state's 2026 job posting, plus $2/hour extra for nights and $2/hour for weekends.</small></li>
-                        <li>Troopers get full pay while training</li>
+                        <li>State troopers<small>Full pay while training, plus extra pay for night and weekend shifts.</small></li>
                         <li>County deputies<small>Each county sets its own pay. Ask the sheriff's office.</small></li>
                         <li>Police work never stops<small>Expect nights, weekends and holidays.</small></li>
                     </ul>
-                    <a class="src" href="https://dps.sd.gov/safety-enforcement/highway-patrol/careers" target="_blank" rel="noopener">Highway Patrol careers &rarr;</a>
+                    <a class="src" href="https://www.sd.gov/dps?id=cs_kb_article_view&amp;sysparm_article=KB0043728" target="_blank" rel="noopener">Highway Patrol careers &rarr;</a>
                 </section>
             </div>
 
@@ -130,9 +134,10 @@
                 </ul>
             </div>
 
-            <a class="ask" href="mailto:SouthDakotaSafetyDays@gmail.com?subject=Question%20about%20becoming%20an%20officer">Got a question? Ask us</a>
+            <a class="ask" href="mailto:SouthDakotaSafetyDays@gmail.com?subject=Question%20about%20becoming%20an%20officer">Got a question? Email us</a>
+            <a class="ask" href="https://www.facebook.com/profile.php?id=61577199266169" target="_blank" rel="noopener" style="background:#1877f2;color:#fff;margin-top:10px;">Message us on Facebook</a>
 
-            <p class="srcs">Sources: <a href="https://atg.sd.gov/LawEnforcement/Training/Certification/basic.aspx" target="_blank" rel="noopener">SD Attorney General, Law Enforcement Training</a>, SD Administrative Rule 2:01:02, <a href="https://dps.sd.gov/safety-enforcement/highway-patrol/careers" target="_blank" rel="noopener">SD Highway Patrol</a> and <a href="https://bhr.sd.gov/lejobs" target="_blank" rel="noopener">SD Bureau of Human Resources</a>. Checked December 2026. Rules and pay can change, so always confirm with the agency.</p>
+            <p class="srcs">Sources: <a href="https://sdlegislature.gov/Rules/Administrative/02:01:02" target="_blank" rel="noopener">SD Administrative Rule 2:01:02</a>, <a href="https://atg.sd.gov/LawEnforcement/Training/Certification/basic.aspx" target="_blank" rel="noopener">SD Attorney General, Law Enforcement Training</a> and <a href="https://www.sd.gov/dps?id=cs_kb_article_view&amp;sysparm_article=KB0043728" target="_blank" rel="noopener">SD Highway Patrol</a>. Checked December 2026. Rules and pay can change, so always confirm with the agency.</p>
         </div>
     </main>
 
