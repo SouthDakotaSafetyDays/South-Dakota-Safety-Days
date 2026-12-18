@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Step Up | Become a First Responder | South Dakota Safety Days</title>
+    <meta name="description" content="Thinking about becoming a police officer, firefighter, EMT or 911 dispatcher in South Dakota? Pick your badge and see what it takes. #StepUpSD">
+    <link rel="canonical" href="https://southdakotasafetydays.com/step-up.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=1">
+    <style>
+        .su { background: #0b1a30; color: #fff; padding: 28px 0 56px; }
+        .su .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+        .su h1, .su h2 { color: #fff; text-transform: uppercase; }
+        .su h1 { font-size: 3.4rem; line-height: 1; margin: 6px 0 12px; }
+        .su h2 { font-size: 1.9rem; margin: 40px 0 14px; }
+        .su .kick { color: var(--gold-light); font-weight: 700; font-size: 13px; letter-spacing: 2px; }
+        .su .lead { color: #c4ccdc; font-size: 18px; }
+        .hs { display: flex; gap: 14px; overflow-x: auto; padding: 4px 0 20px; scrollbar-width: none; }
+        .hs::-webkit-scrollbar { display: none; }
+        .circ { flex-shrink: 0; display: flex; flex-direction: column; align-items: center; gap: 6px; text-decoration: none; color: #fff; font-size: 13px; font-weight: 600; }
+        .circ span { width: 64px; height: 64px; border-radius: 50%; border: 3px solid var(--gold-light); display: flex; align-items: center; justify-content: center; background: #1c2e55; color: var(--gold-light); font-family: var(--head); font-size: 13px; letter-spacing: .5px; }
+        .circ.soon { color: #8e9ab3; } .circ.soon span { border-color: #3a4b70; color: #8e9ab3; }
+        .badges { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 24px; }
+        @media (min-width: 700px) { .badges { grid-template-columns: repeat(4, 1fr); } }
+        .badge { background: #13213f; border: 2px solid #2a3b63; border-radius: 20px; padding: 18px 10px 14px; display: flex; flex-direction: column; align-items: center; gap: 8px; text-decoration: none; color: #fff; transition: transform .15s; }
+        a.badge:hover { transform: scale(1.04); border-color: var(--gold-light); color: #fff; }
+        .badge svg { width: 92px; height: 92px; }
+        .badge b { font-family: var(--head); font-size: 1.4rem; text-transform: uppercase; letter-spacing: 1px; }
+        .badge small { color: #8e9ab3; font-size: 13px; }
+        .badge.live small { color: var(--gold-light); font-weight: 700; }
+        .quizbtn { display: flex; align-items: center; gap: 14px; width: 100%; margin-top: 20px; background: var(--gold-light); color: #0b1a30; border: none; border-radius: 18px; padding: 18px; font: inherit; text-align: left; cursor: pointer; }
+        .quizbtn strong { display: block; font-size: 19px; }
+        #quiz { display: none; background: #13213f; border-radius: 18px; padding: 22px; margin-top: 14px; }
+        #quiz p.q { font-size: 20px; font-weight: 700; margin-bottom: 14px; }
+        #quiz button.a { display: block; width: 100%; text-align: left; background: #1c2e55; color: #fff; border: 2px solid #2a3b63; border-radius: 14px; padding: 14px 16px; margin-bottom: 10px; font: inherit; font-size: 17px; cursor: pointer; }
+        #quiz button.a:hover { border-color: var(--gold-light); }
+        .bar { height: 5px; background: #2a3b63; border-radius: 3px; margin-bottom: 16px; } .bar i { display: block; height: 100%; background: var(--gold-light); border-radius: 3px; width: 0; transition: width .2s; }
+        .reels { display: flex; gap: 12px; overflow-x: auto; scrollbar-width: none; }
+        .reel { flex-shrink: 0; width: 150px; height: 230px; border-radius: 16px; background: #1c2e55; border: 2px dashed #3a4b70; display: flex; flex-direction: column; justify-content: flex-end; padding: 12px; font-size: 14px; font-weight: 700; }
+        .reel em { font-style: normal; color: var(--gold-light); font-size: 12px; letter-spacing: 1px; }
+        .ded { margin-top: 40px; background: #13213f; border-top: 4px solid var(--gold-light); border-radius: 18px; padding: 22px; }
+        .ded .name { font-family: var(--head); font-size: 2.2rem; text-transform: uppercase; line-height: 1.1; }
+        .ded p { color: #c4ccdc; margin: 8px 0 0; }
+        .ded a { color: var(--gold-light); }
+        .cta { display: flex; gap: 10px; margin-top: 20px; }
+        .cta a { flex: 1; text-align: center; padding: 15px; border-radius: 14px; font-weight: 700; text-decoration: none; }
+        .tag { text-align: center; color: var(--gold-light); font-family: var(--head); font-size: 1.5rem; letter-spacing: 1px; margin-top: 28px; }
+        @media (prefers-reduced-motion: reduce) { .badge, .bar i { transition: none; } a.badge:hover { transform: none; } }
+    </style>
+</head>
+<body data-page="stepup">
+
+    <header id="site-header"></header>
+
+    <main class="su">
+        <div class="wrap">
+
+            <div class="hs">
+                <a class="circ" href="across-sd.html"><span>EVENTS</span>Events</a>
+                <a class="circ" href="safety-resources.html"><span>HELP</span>Resources</a>
+                <span class="circ soon"><span>PIERRE</span>Soon</span>
+                <span class="circ soon"><span>TEENS</span>Soon</span>
+                <span class="circ soon"><span>JOBS</span>Soon</span>
+            </div>
+
+            <span class="kick">STEP UP · FIRST RESPONDERS</span>
+            <h1>Pick your badge.</h1>
+            <p class="lead">Tap one. See what it takes, where to train and who's hiring in South Dakota.</p>
+
+            <div class="badges">
+                <a class="badge live" href="police.html">
+                    <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 6L88 20V50C88 74 70 90 50 96C30 90 12 74 12 50V20Z" fill="#1c3a78" stroke="#e6c878" stroke-width="4"/><polygon points="50,28 56,44 73,44 59,54 64,71 50,61 36,71 41,54 27,44 44,44" fill="#e6c878"/></svg>
+                    <b>Police</b><small>Tap to open</small>
+                </a>
+                <div class="badge">
+                    <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M36 10h28l-6 26 26-6v28l-26-6 6 26H36l6-26-26 6V30l26 6z" fill="#c62828" stroke="#e6c878" stroke-width="3.5" stroke-linejoin="round"/></svg>
+                    <b>Firefighter</b><small>Coming soon</small>
+                </div>
+                <div class="badge">
+                    <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="42" fill="#1e6fd9" stroke="#e6c878" stroke-width="4"/><path d="M42 26h16v16h16v16H58v16H42V58H26V42h16z" fill="#fff"/></svg>
+                    <b>EMT</b><small>Coming soon</small>
+                </div>
+                <div class="badge">
+                    <svg viewBox="0 0 100 100" aria-hidden="true"><rect x="8" y="8" width="84" height="84" rx="22" fill="#f2a900" stroke="#e6c878" stroke-width="4"/><text x="50" y="63" text-anchor="middle" font-family="Barlow Condensed, Arial, sans-serif" font-size="38" font-weight="700" fill="#0b1a30">911</text></svg>
+                    <b>Dispatcher</b><small>Coming soon</small>
+                </div>
+            </div>
+
+            <button class="quizbtn" type="button" onclick="startQuiz()" aria-controls="quiz">
+                <span style="font-size:34px;line-height:1;" aria-hidden="true">?</span>
+                <span><strong>Not sure? Take the quiz</strong>5 quick questions. Find your fit.</span>
+            </button>
+            <div id="quiz" aria-live="polite"></div>
+
+            <h2>Real talk</h2>
+            <div class="reels">
+                <div class="reel"><em>YOUR STORY HERE</em>Be on this page. DM us a 30-second video.</div>
+                <div class="reel"><em>COMING SOON</em>A day with a deputy</div>
+                <div class="reel"><em>COMING SOON</em>Why I volunteer</div>
+                <div class="reel"><em>COMING SOON</em>My first 911 call</div>
+            </div>
+
+            <div class="ded">
+                <span class="kick">DEDICATED TO</span>
+                <div class="name">Veronika Hurst</div>
+                <p>Her senior project for Safety Days helped get this information out to students across South Dakota.</p>
+                <p>High school student? Do your senior project with us. <a href="mailto:SouthDakotaSafetyDays@gmail.com?subject=Senior%20project">Email us</a>.</p>
+            </div>
+
+            <div class="cta">
+                <a href="https://www.instagram.com/southdakotasafetydays/" target="_blank" rel="noopener" style="background:#fff;color:#0b1a30;">DM us on Instagram</a>
+                <a href="mailto:SouthDakotaSafetyDays@gmail.com" style="background:#1c2e55;color:#fff;">Email us</a>
+            </div>
+
+            <p class="tag">#StepUpSD</p>
+        </div>
+    </main>
+
+    <footer id="site-footer"></footer>
+
+    <script src="site.js?v=3"></script>
+    <script>
+        var Q = [
+            ['Something goes wrong. You want to...', ['Take charge and keep people safe', 'Get hands-on and fix it', 'Help whoever got hurt', 'Stay calm and send the right help']],
+            ['Your best skill?', ['Reading people', 'Teamwork and muscle', 'Staying calm around blood', 'Doing five things at once']],
+            ['Pick a workspace.', ['On the road', 'At the station with a crew', 'In the back of an ambulance', 'At a desk with a headset']],
+            ['Favorite class?', ['Government or law', 'Shop or PE', 'Biology or health', 'Computers or speech']],
+            ['Best feeling?', ['Solving a case', 'Saving someone\'s home', 'Saving a life', 'Being the voice that sends help']]
+        ];
+        var R = [
+            ['Police', 'police.html'], ['Firefighter', ''], ['EMT', ''], ['911 Dispatcher', '']
+        ];
+        var step = 0, score = [0, 0, 0, 0];
+        function startQuiz() { step = 0; score = [0, 0, 0, 0]; document.getElementById('quiz').style.display = 'block'; show(); }
+        function pick(i) { score[i]++; step++; show(); }
+        function show() {
+            var box = document.getElementById('quiz');
+            if (step < Q.length) {
+                var h = '<div class="bar"><i style="width:' + (step / Q.length * 100) + '%"></i></div>';
+                h += '<p class="q">' + (step + 1) + '/5 · ' + Q[step][0] + '</p>';
+                Q[step][1].forEach(function (a, i) { h += '<button class="a" type="button" onclick="pick(' + i + ')">' + a + '</button>'; });
+                box.innerHTML = h;
+            } else {
+                var best = score.indexOf(Math.max.apply(null, score));
+                var r = R[best];
+                var h = '<span class="kick">YOUR FIT</span><p class="q" style="font-size:2rem;font-family:var(--head);text-transform:uppercase;">' + r[0] + '</p>';
+                h += r[1] ? '<a class="quizbtn" style="text-decoration:none;" href="' + r[1] + '"><strong>Open the ' + r[0] + ' badge &rarr;</strong></a>'
+                          : '<p style="color:#c4ccdc;">The ' + r[0] + ' page is coming soon. Follow us on Instagram so you don\'t miss it.</p>';
+                h += '<button class="a" type="button" onclick="startQuiz()" style="margin-top:12px;">Take it again</button>';
+                box.innerHTML = h;
+            }
+        }
+    </script>
+</body>
+</html>
