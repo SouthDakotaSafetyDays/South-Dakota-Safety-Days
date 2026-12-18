@@ -1,159 +1,171 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>South Dakota Safety Days | Honoring Aurora County First Responders</title>
-<meta name="description" content="South Dakota Safety Days is a yearly event honoring Aurora County's firefighters, law enforcement, EMTs, paramedics and 911 dispatchers. Next stop: White Lake, October 2027.">
-<link rel="canonical" href="https://southdakotasafetydays.com/">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://southdakotasafetydays.com/">
-<meta property="og:title" content="South Dakota Safety Days">
-<meta property="og:description" content="Honoring Aurora County first responders. Next stop: White Lake, October 2027.">
-<meta property="og:image" content="https://southdakotasafetydays.com/images/share-image.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=2">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Step Up | Become a First Responder | South Dakota Safety Days</title>
+    <meta name="description" content="Thinking about becoming a police officer, firefighter, EMT or 911 dispatcher in South Dakota? Pick your badge and see what it takes. #StepUpSD">
+    <link rel="canonical" href="https://southdakotasafetydays.com/step-up.html">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://southdakotasafetydays.com/step-up.html">
+    <meta property="og:title" content="Pick your badge. #StepUpSD">
+    <meta property="og:description" content="Police, firefighter, EMT or 911 dispatcher? Take the 5-question quiz and see what it takes in South Dakota.">
+    <meta property="og:image" content="https://southdakotasafetydays.com/images/stepup-share.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=1">
+    <style>
+        .su { background: #0b1a30; color: #fff; padding: 28px 0 56px; }
+        .su .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+        .su h1, .su h2 { color: #fff; text-transform: uppercase; }
+        .su h1 { font-size: 3.4rem; line-height: 1; margin: 6px 0 12px; }
+        .su h2 { font-size: 1.9rem; margin: 40px 0 14px; }
+        .su .kick { color: var(--gold-light); font-weight: 700; font-size: 15px; letter-spacing: .5px; }
+        .su .lead { color: #c4ccdc; font-size: 18px; }
+        .hs { display: flex; gap: 14px; overflow-x: auto; padding: 4px 0 20px; scrollbar-width: none; }
+        .hs::-webkit-scrollbar { display: none; }
+        .circ { flex-shrink: 0; display: flex; flex-direction: column; align-items: center; gap: 6px; text-decoration: none; color: #fff; font-size: 13px; font-weight: 600; }
+        .circ span { width: 64px; height: 64px; border-radius: 50%; border: 3px solid var(--gold-light); display: flex; align-items: center; justify-content: center; background: #1c2e55; color: var(--gold-light); font-family: var(--head); font-size: 13px; letter-spacing: .5px; }
+        .circ.soon { color: #8e9ab3; } .circ.soon span { border-color: #3a4b70; color: #8e9ab3; }
+        .badges { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 24px; }
+        @media (min-width: 700px) { .badges { grid-template-columns: repeat(4, 1fr); } }
+        .badge { background: #13213f; border: 2px solid #2a3b63; border-radius: 20px; padding: 18px 10px 14px; display: flex; flex-direction: column; align-items: center; gap: 8px; text-decoration: none; color: #fff; transition: transform .15s; }
+        a.badge:hover { transform: scale(1.04); border-color: var(--gold-light); color: #fff; }
+        .badge svg { width: 92px; height: 92px; }
+        .badge b { font-family: var(--head); font-size: 1.4rem; text-transform: uppercase; letter-spacing: 1px; }
+        .badge small { color: #8e9ab3; font-size: 13px; }
+        .badge.live small { color: var(--gold-light); font-weight: 700; }
+        .quizbtn { display: flex; align-items: center; gap: 14px; width: 100%; margin-top: 20px; background: var(--gold-light); color: #0b1a30; border: none; border-radius: 18px; padding: 18px; font: inherit; text-align: left; cursor: pointer; }
+        .quizbtn strong { display: block; font-size: 19px; }
+        #quiz { display: none; background: #13213f; border-radius: 18px; padding: 22px; margin-top: 14px; }
+        #quiz p.q { font-size: 20px; font-weight: 700; margin-bottom: 14px; }
+        #quiz button.a { display: block; width: 100%; text-align: left; background: #1c2e55; color: #fff; border: 2px solid #2a3b63; border-radius: 14px; padding: 14px 16px; margin-bottom: 10px; font: inherit; font-size: 17px; cursor: pointer; }
+        #quiz button.a:hover { border-color: var(--gold-light); }
+        .bar { height: 5px; background: #2a3b63; border-radius: 3px; margin-bottom: 16px; } .bar i { display: block; height: 100%; background: var(--gold-light); border-radius: 3px; width: 0; transition: width .2s; }
+        .reels { display: flex; gap: 12px; overflow-x: auto; scrollbar-width: none; }
+        .reel { position: relative; flex-shrink: 0; width: 150px; height: 230px; border-radius: 16px; background: #1c2e55; display: flex; flex-direction: column; justify-content: flex-end; padding: 12px; font-size: 14px; font-weight: 700; overflow: hidden; }
+        .reel .ri { position: absolute; top: 34px; left: 50%; width: 78px; height: 78px; margin-left: -39px; color: rgba(230,200,120,.85); }
+        .reel .play { position: absolute; top: 10px; right: 10px; width: 28px; height: 28px; border-radius: 50%; background: var(--gold-light); display: flex; align-items: center; justify-content: center; }
+        .reel .play svg { width: 18px; height: 18px; }
+        .reel.you { background: #2a1f0a; border: 2px dashed var(--gold-light); }
+        .reel em { font-style: normal; color: var(--gold-light); font-size: 12px; letter-spacing: 1px; }
+        .ded { margin-top: 40px; background: #13213f; border-top: 4px solid var(--gold-light); border-radius: 18px; padding: 22px; }
+        .ded .name { font-family: var(--head); font-size: 2.2rem; text-transform: uppercase; line-height: 1.1; }
+        .ded p { color: #c4ccdc; margin: 8px 0 0; }
+        .ded a { color: var(--gold-light); }
+        .cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+        .cta a { flex: 1 1 140px; text-align: center; padding: 15px; border-radius: 14px; font-weight: 700; text-decoration: none; }
+        .tag { text-align: center; color: var(--gold-light); font-family: var(--head); font-size: 1.5rem; letter-spacing: 1px; margin-top: 28px; }
+        @media (prefers-reduced-motion: reduce) { .badge, .bar i { transition: none; } a.badge:hover { transform: none; } }
+    </style>
 </head>
-<body data-page="home">
+<body data-page="stepup">
 
-<header id="site-header"></header>
+    <header id="site-header"></header>
 
-<!-- HERO -->
-<section class="hero">
-<div class="slide active"><img src="images/slide3.jpg" alt=""></div>
-<div class="slide"><img src="images/slide4.jpg" alt=""></div>
-<div class="slide"><img src="images/slide5.jpg" alt=""></div>
-<div class="slide"><img src="images/slide6.jpg" alt=""></div>
-<div class="slide"><img src="images/slide7.jpg" alt=""></div>
-<div class="hero-shade"></div>
-<div class="hero-content">
-<span class="eyebrow">Aurora County, South Dakota</span>
-<h1>South Dakota<br>Safety Days</h1>
-<div class="rule"></div>
-<p class="hero-text">Honoring the firefighters, law enforcement officers, EMTs, paramedics and 911 dispatchers who keep our communities safe.</p>
-<p class="hero-note">Thank you, Aurora County. See you in White Lake in October 2027.</p>
-<div class="btn-row">
-<a href="event-info.html" class="btn btn-gold">2027 Event Info</a>
-<a href="past-events.html" class="btn btn-light">Look Back at 2026</a>
-</div>
-</div>
-<div class="dots"></div>
-</section>
+    <main class="su">
+        <div class="wrap">
 
-<!-- STEP UP BANNER -->
-<section style="background:#0b1a30;border-top:4px solid var(--gold-light);padding:36px 0;">
-<div class="container" style="display:flex;flex-wrap:wrap;align-items:center;gap:24px;justify-content:space-between;">
-<div style="display:flex;gap:10px;" aria-hidden="true">
-<svg width="56" height="56" viewBox="0 0 100 100"><path d="M50 6L88 20V50C88 74 70 90 50 96C30 90 12 74 12 50V20Z" fill="#1c3a78" stroke="#e6c878" stroke-width="5"/><polygon points="50,28 56,44 73,44 59,54 64,71 50,61 36,71 41,54 27,44 44,44" fill="#e6c878"/></svg>
-<svg width="56" height="56" viewBox="0 0 100 100"><path d="M36 10h28l-6 26 26-6v28l-26-6 6 26H36l6-26-26 6V30l26 6z" fill="#c62828" stroke="#e6c878" stroke-width="4" stroke-linejoin="round"/></svg>
-<svg width="56" height="56" viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" fill="#1e6fd9" stroke="#e6c878" stroke-width="5"/><path d="M42 26h16v16h16v16H58v16H42V58H26V42h16z" fill="#fff"/></svg>
-<svg width="56" height="56" viewBox="0 0 100 100"><rect x="8" y="8" width="84" height="84" rx="22" fill="#f2a900" stroke="#e6c878" stroke-width="5"/><text x="50" y="64" text-anchor="middle" font-family="Barlow Condensed, Arial, sans-serif" font-size="40" font-weight="700" fill="#0b1a30">911</text></svg>
-</div>
-<div style="flex:1 1 320px;">
-<span class="eyebrow" style="color:var(--gold-light);">New · #StepUpSD</span>
-<h2 style="color:#fff;margin-bottom:6px;">Thinking about becoming a first responder?</h2>
-<p style="color:#c4ccdc;margin:0;">Pick your badge, take the 5-question quiz, and see what it takes in South Dakota.</p>
-</div>
-<a href="step-up.html" class="btn btn-gold">Pick your badge</a>
-</div>
-</section>
+            <div class="hs">
+                <a class="circ" href="across-sd.html"><span>EVENTS</span>Events</a>
+                <span class="circ soon"><span>HELP</span>Soon</span>
+                <span class="circ soon"><span>PIERRE</span>Soon</span>
+                <span class="circ soon"><span>TEENS</span>Soon</span>
+                <span class="circ soon"><span>JOBS</span>Soon</span>
+            </div>
 
-<!-- WHAT IT IS -->
-<section class="section">
-<div class="container split">
-<div>
-<span class="eyebrow">What Safety Days Is</span>
-<h2>A weekend for the people who show up for us</h2>
-<div class="rule"></div>
-</div>
-<div>
-<p class="lead">South Dakota Safety Days brings families face to face with the crews who answer the call. Meet them, see the rigs, learn skills that save lives, and say thank you in person.</p>
-<p>Aurora County was the first county in South Dakota to proclaim October as First Responders Appreciation Month. The state followed in January 2026. Safety Days is how we celebrate it, every October.</p>
-<div class="btn-row">
-<a href="about.html" class="btn btn-outline">Our Story</a>
-</div>
-</div>
-</div>
-</section>
+            <span class="kick">First responder careers in South Dakota</span>
+            <h1>Pick your badge.</h1>
+            <p class="lead">Tap one. See what it takes, where to train and who's hiring in South Dakota.</p>
 
-<!-- SAVE THE DATE -->
-<section class="section section-paper">
-<div class="container">
-<div class="date-box">
-<div>
-<span class="eyebrow">Save the Date</span>
-<h2>2027 is coming to White Lake</h2>
-<p>We're taking Safety Days to White Lake for year two. Exact dates and venues will be announced soon. Follow us on Facebook so you don't miss it.</p>
-<div class="btn-row">
-<a href="event-info.html" class="btn btn-gold">Event Info</a>
-<a href="https://www.facebook.com/profile.php?id=61577199266169" class="btn btn-light" target="_blank" rel="noopener">Follow on Facebook</a>
-</div>
-</div>
-<div class="date-facts">
-<div><strong>When</strong><span>October 2027</span></div>
-<div><strong>Where</strong><span>White Lake, SD</span></div>
-<div><strong>Dates</strong><span>Coming soon</span></div>
-</div>
-</div>
-</div>
-</section>
+            <div class="badges">
+                <a class="badge live" href="police.html">
+                    <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 6L88 20V50C88 74 70 90 50 96C30 90 12 74 12 50V20Z" fill="#1c3a78" stroke="#e6c878" stroke-width="4"/><polygon points="50,28 56,44 73,44 59,54 64,71 50,61 36,71 41,54 27,44 44,44" fill="#e6c878"/></svg>
+                    <b>Police</b><small>Tap to open</small>
+                </a>
+                <div class="badge">
+                    <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M36 10h28l-6 26 26-6v28l-26-6 6 26H36l6-26-26 6V30l26 6z" fill="#c62828" stroke="#e6c878" stroke-width="3.5" stroke-linejoin="round"/></svg>
+                    <b>Firefighter</b><small>Coming soon</small>
+                </div>
+                <div class="badge">
+                    <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="42" fill="#1e6fd9" stroke="#e6c878" stroke-width="4"/><path d="M42 26h16v16h16v16H58v16H42V58H26V42h16z" fill="#fff"/></svg>
+                    <b>EMT</b><small>Coming soon</small>
+                </div>
+                <div class="badge">
+                    <svg viewBox="0 0 100 100" aria-hidden="true"><rect x="8" y="8" width="84" height="84" rx="22" fill="#f2a900" stroke="#e6c878" stroke-width="4"/><text x="50" y="63" text-anchor="middle" font-family="Barlow Condensed, Arial, sans-serif" font-size="38" font-weight="700" fill="#0b1a30">911</text></svg>
+                    <b>Dispatcher</b><small>Coming soon</small>
+                </div>
+            </div>
 
-<!-- 2026 LOOK BACK -->
-<section class="section">
-<div class="container">
-<div class="section-head center">
-<span class="eyebrow">October 9 &amp; 10, 2026 · Plankinton</span>
-<h2>Our first year</h2>
-<div class="rule"></div>
-<p class="lead">Two days, three venues, and a whole county turning out for its first responders.</p>
-</div>
-<div class="grid-3">
-<div class="card">
-<div class="card-day">Friday</div>
-<h3>Self-Defense Class</h3>
-<p>Hands-on training with Shihan David Sheets of SoDak Kyokushin Karate at the Plankinton School Gym.</p>
-</div>
-<div class="card">
-<div class="card-day">Friday</div>
-<h3>PTSD 9-1-1 Film &amp; Panel</h3>
-<p>The South Dakota premiere at Silo Market, with director Conrad Weaver and a live panel.</p>
-</div>
-<div class="card">
-<div class="card-day">Saturday</div>
-<h3>Main Event</h3>
-<p>Crews and rigs, Stop the Bleed and fire extinguisher training, kids' activities and an awards ceremony at the Aurora County Ag Building.</p>
-</div>
-</div>
-<div class="video-wrap" style="max-width:900px;margin:40px auto 0;">
-<h3 style="text-align:center;margin-bottom:6px;">Our weekend in Plankinton</h3>
-<p style="text-align:center;max-width:680px;margin:0 auto 18px;">Here's a short look back at our very first South Dakota Safety Days in Plankinton, from Friday's movie night to Saturday's main event and awards. Thank you to every first responder, family, sponsor and neighbor who came out and made it so special. A big thank you to Mallory Bohr, owner of <a href="https://simplememoriesphoto.com/" target="_blank" rel="noopener">Simple Memories Photography</a>, for capturing it all. We hope to see you next year in White Lake!</p>
-<video controls preload="none" playsinline poster="images/video-poster.jpg" style="width:100%;display:block;border-radius:var(--radius);background:#000;">
-<source src="images/safety-days-2026.mp4" type="video/mp4">
-</video>
-<p style="text-align:center;color:var(--muted);font-size:14px;margin-top:10px;">Video by Mallory Bohr, <a href="https://simplememoriesphoto.com/" target="_blank" rel="noopener">Simple Memories Photography</a></p>
-</div>
-<div class="btn-row" style="justify-content:center;">
-<a href="past-events.html" class="btn btn-navy">See 2026 Photos &amp; Recap</a>
-</div>
-</div>
-</section>
+            <button class="quizbtn" type="button" onclick="startQuiz()" aria-controls="quiz">
+                <span style="font-size:34px;line-height:1;" aria-hidden="true">?</span>
+                <span><strong>Not sure? Take the quiz</strong>5 quick questions. Find your fit.</span>
+            </button>
+            <div id="quiz" aria-live="polite"></div>
 
-<!-- SUPPORT BAND -->
-<section class="cta-band">
-<div class="container inner">
-<div>
-<h2>Help us make 2027 happen</h2>
-<p>Sponsor the event, reserve a vendor table, or volunteer for the day.</p>
-</div>
-<a href="support.html" class="btn btn-navy">Ways to Support</a>
-</div>
-</section>
+            <h2>Real talk</h2>
+            <div class="reels">
+                <div class="reel you"><svg class="ri" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4zM12 17a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/></svg><em>YOUR STORY HERE</em>Be on this page. DM us a 30-second video.</div>
+                <div class="reel" style="background:#1c3a78;"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 7v10l8-5z" fill="#0b1a30"/></svg></span><svg class="ri" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg><em>COMING SOON</em>A day with a deputy</div>
+                <div class="reel" style="background:#5a1a1a;"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 7v10l8-5z" fill="#0b1a30"/></svg></span><svg class="ri" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c1 4 6 6 6 11a6 6 0 0 1-12 0c0-3 2-4 3-6 1 2 2 2 3 2 0-3-1-5 0-7z"/></svg><em>COMING SOON</em>Why I volunteer</div>
+                <div class="reel" style="background:#5a4300;"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 7v10l8-5z" fill="#0b1a30"/></svg></span><svg class="ri" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2M4 14h3v5H4zM17 14h3v5h-3zM20 19c0 1-2 2-5 2"/></svg><em>COMING SOON</em>My first 911 call</div>
+            </div>
 
-<footer id="site-footer"></footer>
+            <div class="ded">
+                <span class="kick">Based on the senior project of</span>
+                <div class="name">Veronika Hurst</div>
+                <p>This page started as Veronika's senior project for South Dakota Safety Days. She wanted students across the state to know what it takes to become a first responder.</p>
+                <p>High school student? Do your senior project with us. <a href="mailto:SouthDakotaSafetyDays@gmail.com?subject=Senior%20project">Email us</a>.</p>
+            </div>
 
-<script src="site.js?v=2"></script>
+            <div class="cta">
+                <a href="https://www.instagram.com/southdakotasafetydays/" target="_blank" rel="noopener" style="background:#fff;color:#0b1a30;">DM us on Instagram</a>
+                <a href="https://www.facebook.com/profile.php?id=61577199266169" target="_blank" rel="noopener" style="background:#1877f2;color:#fff;">Message us on Facebook</a>
+                <a href="mailto:SouthDakotaSafetyDays@gmail.com" style="background:#1c2e55;color:#fff;">Email us</a>
+            </div>
+
+            <p class="tag">#StepUpSD</p>
+        </div>
+    </main>
+
+    <footer id="site-footer"></footer>
+
+    <script src="site.js?v=3"></script>
+    <script>
+        var Q = [
+            ['Something goes wrong. You want to...', ['Take charge and keep people safe', 'Get hands-on and fix it', 'Help whoever got hurt', 'Stay calm and send the right help']],
+            ['Your best skill?', ['Reading people', 'Teamwork and muscle', 'Staying calm around blood', 'Doing five things at once']],
+            ['Pick a workspace.', ['On the road', 'At the station with a crew', 'In the back of an ambulance', 'At a desk with a headset']],
+            ['Favorite class?', ['Government or law', 'Shop or PE', 'Biology or health', 'Computers or speech']],
+            ['Best feeling?', ['Solving a case', 'Saving someone\'s home', 'Saving a life', 'Being the voice that sends help']]
+        ];
+        var R = [
+            ['Police', 'police.html'], ['Firefighter', ''], ['EMT', ''], ['911 Dispatcher', '']
+        ];
+        var step = 0, score = [0, 0, 0, 0];
+        function startQuiz() { step = 0; score = [0, 0, 0, 0]; document.getElementById('quiz').style.display = 'block'; show(); }
+        function pick(i) { score[i]++; step++; show(); }
+        function show() {
+            var box = document.getElementById('quiz');
+            if (step < Q.length) {
+                var h = '<div class="bar"><i style="width:' + (step / Q.length * 100) + '%"></i></div>';
+                h += '<p class="q">' + (step + 1) + '/5 · ' + Q[step][0] + '</p>';
+                Q[step][1].forEach(function (a, i) { h += '<button class="a" type="button" onclick="pick(' + i + ')">' + a + '</button>'; });
+                box.innerHTML = h;
+            } else {
+                var best = score.indexOf(Math.max.apply(null, score));
+                var r = R[best];
+                var h = '<span class="kick">Your fit</span><p class="q" style="font-size:2rem;font-family:var(--head);text-transform:uppercase;">' + r[0] + '</p>';
+                h += r[1] ? '<a class="quizbtn" style="text-decoration:none;" href="' + r[1] + '"><strong>Open the ' + r[0] + ' badge &rarr;</strong></a>'
+                          : '<p style="color:#c4ccdc;">The ' + r[0] + ' page is coming soon. Follow us on Instagram or Facebook so you don\'t miss it.</p>';
+                h += '<button class="a" type="button" onclick="startQuiz()" style="margin-top:12px;">Take it again</button>';
+                box.innerHTML = h;
+            }
+        }
+    </script>
 </body>
 </html>
