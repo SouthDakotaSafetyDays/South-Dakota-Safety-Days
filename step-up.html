@@ -16,7 +16,7 @@
         .su h1, .su h2 { color: #fff; text-transform: uppercase; }
         .su h1 { font-size: 3.4rem; line-height: 1; margin: 6px 0 12px; }
         .su h2 { font-size: 1.9rem; margin: 40px 0 14px; }
-        .su .kick { color: var(--gold-light); font-weight: 700; font-size: 13px; letter-spacing: 2px; }
+        .su .kick { color: var(--gold-light); font-weight: 700; font-size: 15px; letter-spacing: .5px; }
         .su .lead { color: #c4ccdc; font-size: 18px; }
         .hs { display: flex; gap: 14px; overflow-x: auto; padding: 4px 0 20px; scrollbar-width: none; }
         .hs::-webkit-scrollbar { display: none; }
@@ -39,7 +39,11 @@
         #quiz button.a:hover { border-color: var(--gold-light); }
         .bar { height: 5px; background: #2a3b63; border-radius: 3px; margin-bottom: 16px; } .bar i { display: block; height: 100%; background: var(--gold-light); border-radius: 3px; width: 0; transition: width .2s; }
         .reels { display: flex; gap: 12px; overflow-x: auto; scrollbar-width: none; }
-        .reel { flex-shrink: 0; width: 150px; height: 230px; border-radius: 16px; background: #1c2e55; border: 2px dashed #3a4b70; display: flex; flex-direction: column; justify-content: flex-end; padding: 12px; font-size: 14px; font-weight: 700; }
+        .reel { position: relative; flex-shrink: 0; width: 150px; height: 230px; border-radius: 16px; background: #1c2e55; display: flex; flex-direction: column; justify-content: flex-end; padding: 12px; font-size: 14px; font-weight: 700; overflow: hidden; }
+        .reel .ri { position: absolute; top: 34px; left: 50%; width: 78px; height: 78px; margin-left: -39px; color: rgba(230,200,120,.85); }
+        .reel .play { position: absolute; top: 10px; right: 10px; width: 28px; height: 28px; border-radius: 50%; background: var(--gold-light); display: flex; align-items: center; justify-content: center; }
+        .reel .play svg { width: 18px; height: 18px; }
+        .reel.you { background: #2a1f0a; border: 2px dashed var(--gold-light); }
         .reel em { font-style: normal; color: var(--gold-light); font-size: 12px; letter-spacing: 1px; }
         .ded { margin-top: 40px; background: #13213f; border-top: 4px solid var(--gold-light); border-radius: 18px; padding: 22px; }
         .ded .name { font-family: var(--head); font-size: 2.2rem; text-transform: uppercase; line-height: 1.1; }
@@ -60,13 +64,13 @@
 
             <div class="hs">
                 <a class="circ" href="across-sd.html"><span>EVENTS</span>Events</a>
-                <a class="circ" href="safety-resources.html"><span>HELP</span>Resources</a>
+                <span class="circ soon"><span>HELP</span>Soon</span>
                 <span class="circ soon"><span>PIERRE</span>Soon</span>
                 <span class="circ soon"><span>TEENS</span>Soon</span>
                 <span class="circ soon"><span>JOBS</span>Soon</span>
             </div>
 
-            <span class="kick">STEP UP · FIRST RESPONDERS</span>
+            <span class="kick">First responder careers in South Dakota</span>
             <h1>Pick your badge.</h1>
             <p class="lead">Tap one. See what it takes, where to train and who's hiring in South Dakota.</p>
 
@@ -97,16 +101,16 @@
 
             <h2>Real talk</h2>
             <div class="reels">
-                <div class="reel"><em>YOUR STORY HERE</em>Be on this page. DM us a 30-second video.</div>
-                <div class="reel"><em>COMING SOON</em>A day with a deputy</div>
-                <div class="reel"><em>COMING SOON</em>Why I volunteer</div>
-                <div class="reel"><em>COMING SOON</em>My first 911 call</div>
+                <div class="reel you"><svg class="ri" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4zM12 17a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/></svg><em>YOUR STORY HERE</em>Be on this page. DM us a 30-second video.</div>
+                <div class="reel" style="background:#1c3a78;"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 7v10l8-5z" fill="#0b1a30"/></svg></span><svg class="ri" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg><em>COMING SOON</em>A day with a deputy</div>
+                <div class="reel" style="background:#5a1a1a;"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 7v10l8-5z" fill="#0b1a30"/></svg></span><svg class="ri" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c1 4 6 6 6 11a6 6 0 0 1-12 0c0-3 2-4 3-6 1 2 2 2 3 2 0-3-1-5 0-7z"/></svg><em>COMING SOON</em>Why I volunteer</div>
+                <div class="reel" style="background:#5a4300;"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 7v10l8-5z" fill="#0b1a30"/></svg></span><svg class="ri" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2M4 14h3v5H4zM17 14h3v5h-3zM20 19c0 1-2 2-5 2"/></svg><em>COMING SOON</em>My first 911 call</div>
             </div>
 
             <div class="ded">
-                <span class="kick">BASED ON THE SENIOR PROJECT OF</span>
+                <span class="kick">Based on the senior project of</span>
                 <div class="name">Veronika Hurst</div>
-                <p>This page grew out of Veronika's senior project for South Dakota Safety Days, sharing what it takes to become a first responder with students across the state.</p>
+                <p>This page started as Veronika's senior project for South Dakota Safety Days. She wanted students across the state to know what it takes to become a first responder.</p>
                 <p>High school student? Do your senior project with us. <a href="mailto:SouthDakotaSafetyDays@gmail.com?subject=Senior%20project">Email us</a>.</p>
             </div>
 
@@ -147,7 +151,7 @@
             } else {
                 var best = score.indexOf(Math.max.apply(null, score));
                 var r = R[best];
-                var h = '<span class="kick">YOUR FIT</span><p class="q" style="font-size:2rem;font-family:var(--head);text-transform:uppercase;">' + r[0] + '</p>';
+                var h = '<span class="kick">Your fit</span><p class="q" style="font-size:2rem;font-family:var(--head);text-transform:uppercase;">' + r[0] + '</p>';
                 h += r[1] ? '<a class="quizbtn" style="text-decoration:none;" href="' + r[1] + '"><strong>Open the ' + r[0] + ' badge &rarr;</strong></a>'
                           : '<p style="color:#c4ccdc;">The ' + r[0] + ' page is coming soon. Follow us on Instagram or Facebook so you don\'t miss it.</p>';
                 h += '<button class="a" type="button" onclick="startQuiz()" style="margin-top:12px;">Take it again</button>';
